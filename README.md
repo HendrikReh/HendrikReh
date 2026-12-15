@@ -7,7 +7,7 @@ Building fast, native backgammon engines and study tools tailored for macOS on A
 | **NeonDojo** | Native macOS desktop backgammon study & play app — match analysis, rollouts, position search, FSRS flashcards, and multi-engine play | Rust · GPUI · SQLite | [Manual](https://hendrikreh.github.io/neondojo/) · *(private repo)* |
 | [**NeonGammon**](https://github.com/HendrikReh/neongammon) | 24-NN cubeful backgammon engine with multi-ply search, Monte Carlo rollouts, exact bearoff DB, and MLX GPU training | C++17 · Accelerate · Python · MLX | [Repo](https://github.com/HendrikReh/neongammon) · [Manual](https://hendrikreh.github.io/neongammon/) · [Releases](https://github.com/HendrikReh/neongammon/releases) |
 
-### Other Public Projects
+### Other Projects
 
 - [**BundleWalker**](https://github.com/HendrikReh/BundleWalker) — Local-first tool turning source bundles into cited, interlinked Markdown knowledge workspaces with immutable evidence.
 - **Folio** — Native macOS photo manager for large RAW libraries. *(private repo)*
