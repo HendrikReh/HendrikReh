@@ -5,7 +5,7 @@ Building fast, native backgammon engines and study tools tailored for macOS on A
 | Project | Description |
 | :---: | --- |
 | [<img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neondojo-logo.svg" width="40" height="40" alt=""><br>**NeonDojo**](https://hendrikreh.github.io/neondojo/) | Native macOS backgammon app for match analysis, rollouts, position search, FSRS flashcards, and play against multiple engines. |
-| [<img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neondojo-logo.svg" width="40" height="40" alt=""><br>**NeonGammon**](https://github.com/HendrikReh/neongammon) | Cubeful backgammon engine with 24 neural networks, multi-ply search, Monte Carlo rollouts, an exact bearoff database, and GPU training with MLX. |
+| [<img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="40" height="40" alt=""><br>**NeonGammon**](https://github.com/HendrikReh/neongammon) | Cubeful backgammon engine with 24 neural networks, multi-ply search, Monte Carlo rollouts, an exact bearoff database, and GPU training with MLX. |
 
 ### Cybersecurity
 
