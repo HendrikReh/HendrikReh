@@ -8,7 +8,7 @@ How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh
 
 | Project | What you can do |
 | :---: | --- |
-| [<img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neondojo-logo.svg" width="40" height="40" alt=""><br>**NeonDojo**](https://hendrikreh.github.io/neondojo/) | Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards. |
+| [<img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="40" height="40" alt=""><br>**NeonDojo**](https://github.com/HendrikReh/neondojo) | Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards. |
 | [<img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="40" height="40" alt=""><br>**NeonGammon**](https://github.com/HendrikReh/neongammon) | Use the engine’s Python API or CLI to compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts. |
 
 ## Cybersecurity
