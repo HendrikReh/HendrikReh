@@ -1,37 +1,41 @@
-### Apple Silicon Backgammon Suite
+# Hendrik Reh
 
-Building fast, native backgammon engines and study tools tailored for macOS on Apple Silicon (`arm64`).
+I build native macOS apps and command-line tools in Rust, Swift, C++, and Python.
+
+## Backgammon on Apple Silicon
+
+How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh.github.io/neondojo/user-guide/#your-first-decision) or [rank the moves with NeonGammon](https://hendrikreh.github.io/neongammon/#analyze-a-decision).
 
 <table>
   <thead>
     <tr>
       <th width="23%">&numsp;&numsp;&numsp;Project&numsp;&numsp;&numsp;</th>
-      <th width="900">Description</th>
+      <th width="900">What you can do</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center">
-        <a href="https://hendrikreh.github.io/neondojo/"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neondojo-logo.svg" width="40" height="40" alt=""><br><strong>NeonDojo</strong></a>
+        <a href="https://github.com/HendrikReh/neondojo"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="40" height="40" alt=""><br><strong>NeonDojo</strong></a>
       </td>
-      <td>Native macOS back&shy;gammon app for match analysis, rollouts, position search, FSRS flashcards, and play against multiple engines.</td>
+      <td>Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards.</td>
     </tr>
     <tr>
       <td align="center">
         <a href="https://github.com/HendrikReh/neongammon"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="40" height="40" alt=""><br><strong>NeonGammon</strong></a>
       </td>
-      <td>Cubeful back&shy;gammon engine with 24 neural networks, multi-ply search, Monte Carlo rollouts, an exact bearoff database, and GPU training with MLX.</td>
+      <td>Use the engine’s Python API or CLI to compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts.</td>
     </tr>
   </tbody>
 </table>
 
-### Cybersecurity
+## Cybersecurity
 
 <table>
   <thead>
     <tr>
       <th width="23%">&numsp;&numsp;&numsp;Project&numsp;&numsp;&numsp;</th>
-      <th width="900">Description</th>
+      <th width="900">What you can do</th>
     </tr>
   </thead>
   <tbody>
@@ -39,24 +43,24 @@ Building fast, native backgammon engines and study tools tailored for macOS on A
       <td align="center">
         <a href="https://github.com/HendrikReh/fireshark"><img src="https://raw.githubusercontent.com/HendrikReh/fireshark/master/docs/assets/fireshark-logo.svg" width="40" height="40" alt=""><br><strong>Fireshark</strong></a>
       </td>
-      <td>Rust packet analyzer with a command-line interface and an MCP server.</td>
+      <td>Follow TCP conversations in a packet capture with the <a href="https://github.com/HendrikReh/fireshark#quick-start">Rust CLI</a> or query packets through the <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP server</a>.</td>
     </tr>
     <tr>
       <td align="center">
         <a href="https://github.com/HendrikReh/hopper_reverse_toolkit"><img src="https://raw.githubusercontent.com/HendrikReh/hopper_reverse_toolkit/master/docs/assets/hopper-logo.svg#svgView(viewBox(60,59,380,380))" width="40" height="40" alt=""><br><strong>Hopper Reverse Toolkit</strong></a>
       </td>
-      <td>Python tools for exporting analysis results and importing annotations in Hopper.</td>
+      <td>Use Python to turn Hopper exports into <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/docs/generate_mermaid.md">Mermaid diagrams</a> and <a href="https://github.com/HendrikReh/hopper_reverse_toolkit#applying-annotations-inside-hopper">write annotations back to Hopper</a>.</td>
     </tr>
   </tbody>
 </table>
 
-### Other Projects
+## Notes and photos
 
 <table>
   <thead>
     <tr>
       <th width="23%">&numsp;&numsp;&numsp;Project&numsp;&numsp;&numsp;</th>
-      <th width="900">Description</th>
+      <th width="900">What you can do</th>
     </tr>
   </thead>
   <tbody>
@@ -64,13 +68,13 @@ Building fast, native backgammon engines and study tools tailored for macOS on A
       <td align="center">
         <a href="https://github.com/HendrikReh/BundleWalker"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="40" height="40" alt=""><br><strong>BundleWalker</strong></a>
       </td>
-      <td>Local-first tool turning source bundles into cited, interlinked Markdown knowledge workspaces with immutable evidence.</td>
+      <td><a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/tutorial.md">Build a local wiki</a> from Markdown and plain text. Ask questions and follow citations back to the source.</td>
     </tr>
     <tr>
       <td align="center">
         <a href="https://github.com/HendrikReh/Folio"><img src="https://raw.githubusercontent.com/HendrikReh/Folio/main/Branding/AppIcon.svg#svgView(viewBox(100,100,824,824))" width="40" height="40" alt=""><br><strong>Folio</strong></a>
       </td>
-      <td>Native macOS photo manager for large RAW libraries.</td>
+      <td><a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#2-first-steps">Organize a RAW photo library</a> on your Mac without moving the originals. Browse smart previews while your drive is disconnected.</td>
     </tr>
   </tbody>
 </table>
