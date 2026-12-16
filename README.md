@@ -1,6 +1,6 @@
 # Hendrik Reh
 
-I build native macOS apps and command-line tools in Rust, Swift, C++, and Python.
+I like building native macOS apps and command-line tools using Rust, Swift, C++, and Python.
 
 ## Backgammon on Apple Silicon
 
