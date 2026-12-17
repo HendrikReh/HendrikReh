@@ -12,7 +12,7 @@
   <a href="#notes-and-photos">Notes &amp; photos</a>
 </p>
 
-<h2><a name="backgammon-on-apple-silicon"><img src="assets/backgammon.svg" width="100%" alt="Backgammon on Apple Silicon"></a></h2>
+<h2><a name="backgammon-on-apple-silicon"><img src="assets/backgammon.svg" width="100%" align="top" alt="Backgammon on Apple Silicon"></a></h2>
 
 How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hendrikreh.github.io/neondojo/user-guide/#your-first-decision) or [rank the moves with NeonGammon](https://hendrikreh.github.io/neongammon/#analyze-a-decision).
 
@@ -45,7 +45,7 @@ How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hen
   </tbody>
 </table>
 
-<h2><a name="cybersecurity"><img src="assets/cybersecurity.svg" width="100%" alt="Cybersecurity"></a></h2>
+<h2><a name="cybersecurity"><img src="assets/cybersecurity.svg" width="100%" align="top" alt="Cybersecurity"></a></h2>
 
 <table>
   <tbody>
@@ -74,7 +74,7 @@ How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hen
   </tbody>
 </table>
 
-<h2><a name="notes-and-photos"><img src="assets/notes-and-photos.svg" width="100%" alt="Notes and photos"></a></h2>
+<h2><a name="notes-and-photos"><img src="assets/notes-and-photos.svg" width="100%" align="top" alt="Notes and photos"></a></h2>
 
 <table>
   <tbody>
