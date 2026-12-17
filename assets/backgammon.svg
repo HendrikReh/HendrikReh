@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title">
+  <title id="title">Backgammon on Apple Silicon</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#15304a"/>
+      <stop offset="0.28" stop-color="#855068"/>
+      <stop offset="0.46" stop-color="#ff775b"/>
+      <stop offset="0.69" stop-color="#ffb067"/>
+      <stop offset="1" stop-color="#18354b"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop offset="0" stop-color="#091725"/>
+      <stop offset=".45" stop-color="#0b1c2b"/>
+      <stop offset=".59" stop-color="#0b1c2b" stop-opacity=".94"/>
+      <stop offset=".8" stop-color="#0b1c2b" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff6038" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ff6038" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="disc" x2="0" y2="1">
+      <stop stop-color="#ffcf84"/>
+      <stop offset="1" stop-color="#ff533e"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-2 12 1-1-4 9 2-1-4 9 4-2-6 10 5-2-7 11 8-3-1 6h7v-6l8 3-7-11 5 2-6-10 4 2-4-9 2 1-4-9 1 1z"/>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#217e86"/>
+      <stop offset="1" stop-color="#062337"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1200v132H0z"/>
+  <!-- Evening over the lake -->
+  <ellipse cx="985" cy="68" rx="177" ry="113" fill="url(#glow)"/>
+  <circle cx="985" cy="64" r="52" fill="url(#disc)"/>
+  <path fill="#fc7460" d="M730 32l65-10 40 2 13-5 33-1 27 7 39 5-79-2-31 6zm306-12 47-3 32-11 48 2 37-6v15l-47 4-41-4-32 6z"/>
+  <path fill="#ffb16c" d="M827 37h43l30-6 60 5-36 1-25 4zm177-5 37-1 35-6 70 2-47 4-21 4z"/>
+  <path fill="#54465c" d="M635 79l88-50 37 15 34-9 40 22 43-12 37 18 28-4 37 13 34-12 13 1 45-22 26 9 36-25 67 15v55H635z"/>
+  <path fill="#254159" d="M650 23l70 25 61-19 20 9 26 26 29-8 29 7 18 9 39 4 36 11 51-16 29-5 11-7 14 2 19-17 32-6 28-26 38 12v72H650z"/>
+  <path fill="#133147" d="M711 42l68 15 38 13 26-2 37 10 28 1 35 13h92l40-19 25-2 26-19 19-2 55-37v84H711z"/>
+  <path fill="url(#lake)" d="M650 92h550v40H650z"/>
+  <path fill="#f97355" d="M887 92h205l-76 4 29 2-72 3 35 1-14 3 27 2-60 2 11-3-34-1 36-3-55-1 28-4zM959 112h49l-18 2h30l-58 4 16-3zm30 10 16 1-34 2z"/>
+  <path stroke="#ffca7c" stroke-width="2" d="M957 96h47m-25 5h25m-29 5h18m-14 6h15m-25 8h20m-8 9h15"/>
+  <path stroke="#39c3b9" d="M809 98h90m-62 7h75m-43 4h57m-102 5h40m23 9h63m-30-10h27m88-15h76m-57 6h86m-103 6h20m12 6h35m-87 5h44m-27 5h90"/>
+  <!-- Torii and reflection -->
+  <g fill="#071624">
+    <path d="M942 48q43 8 86 0l-4 7-15 2 3 38h-8l-1-38h-36l-1 38h-8l3-38-15-2z"/>
+    <path d="M951 64h68v4h-68zm31-8h6v9h-6z"/>
+    <path opacity=".75" d="M954 98h17l-7 3 3 2-6 13-1-15zm47 0 13 1-4 3 3 1-5 12-3-14z"/>
+    <path d="M660 50l125-10 47 30 55 18 38 5-12 4-68 1-33 10 58 8 40 16H660zm540-23-33 16-11 13-38 15-24 13-50 10 49 1-12 5 57 4-23 4 8 4-65 20h142z"/>
+    <use href="#pine" transform="translate(823 22) scale(1.3)"/>
+    <use href="#pine" transform="translate(843 47) scale(.8)"/>
+    <use href="#pine" transform="translate(865 58) scale(.65)"/>
+    <use href="#pine" transform="translate(1129 37) scale(.95)"/>
+    <use href="#pine" transform="translate(1148 12) scale(1.2)"/>
+    <use href="#pine" transform="translate(1165 26) scale(.9)"/>
+    <use href="#pine" transform="translate(1191 -22) scale(1.9)"/>
+  </g>
+  <path fill="url(#ink)" d="M0 0h1200v132H0z"/>
+
+  <!-- Chapter mark and title -->
+  <g transform="translate(34 30)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g transform="rotate(-13 23 25)">
+      <rect x="3" y="4" width="42" height="42" rx="8" stroke="#ff8062"/>
+      <path d="M14 15h.1M24 25h.1M34 35h.1" stroke="#ff8062" stroke-width="7"/>
+    </g>
+    <g transform="rotate(12 52 47)">
+      <rect x="31" y="26" width="42" height="42" rx="8" fill="#0a1826" stroke="#50e4ca"/>
+      <circle cx="52" cy="47" r="4.5" fill="#50e4ca"/>
+    </g>
+  </g>
+  <text x="135" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-.8" fill="#fff3db">Backgammon on Apple Silicon</text>
+</svg>
