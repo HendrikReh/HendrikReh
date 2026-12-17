@@ -84,7 +84,7 @@
     <tr>
       <td>
         Use Python to turn Hopper exports into <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/docs/generate_mermaid.md">Mermaid diagrams</a> and <a href="https://github.com/HendrikReh/hopper_reverse_toolkit#applying-annotations-inside-hopper">write annotations back to Hopper</a>. Document how functions call each other in <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> pages.<br>
-        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/LICENSE">Noncommercial license</a>
+        <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/">Hopper Reverse Toolkit website</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/LICENSE">Noncommercial license</a>
       </td>
     </tr>
   </tbody>
@@ -105,7 +105,7 @@
     <tr>
       <td>
         <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/tutorial.md">Build a local wiki</a> from Markdown and plain text. Edit <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> pages, ask questions, and follow citations to the source.<br>
-        <a href="https://github.com/HendrikReh/BundleWalker/blob/master/LICENSE">Noncommercial license</a>
+        <a href="https://hendrikreh.github.io/BundleWalker/">BundleWalker website</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/LICENSE">Noncommercial license</a>
       </td>
     </tr>
     <tr>
