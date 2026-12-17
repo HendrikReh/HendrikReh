@@ -28,7 +28,7 @@ How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh
         <a href="https://github.com/HendrikReh/neongammon"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="40" height="40" alt=""><br><strong>NeonGammon</strong></a>
       </td>
       <td>
-        Use the engine’s Python API or CLI to compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts.<br>
+        Use the engine’s Python API or CLI to compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts. Read the <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format (OKF)</a> pages to see <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">how NeonGammon selects a model and ranks moves</a>.<br>
         <a href="https://github.com/HendrikReh/neongammon/blob/main/docs/LICENSE-NONCOMMERCIAL.md">Noncommercial license for selected additions</a> · <a href="https://github.com/HendrikReh/neongammon/blob/main/LICENSE">MPL 2.0 for the engine and Python package</a>
       </td>
     </tr>
