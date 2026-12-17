@@ -18,8 +18,6 @@
   <img src="assets/backgammon.svg" width="100%" align="top" alt="Backgammon on Apple Silicon">
 </h2>
 
-How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hendrikreh.github.io/neondojo/user-guide/#your-first-decision) or [rank the moves with NeonGammon](https://hendrikreh.github.io/neongammon/#analyze-a-decision).
-
 <table>
   <tbody>
     <tr>
