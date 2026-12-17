@@ -73,7 +73,7 @@
     <tr>
       <td>
         Follow a TCP conversation with the <a href="https://github.com/HendrikReh/fireshark#quick-start">Rust CLI</a> or query a capture through the <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP server</a>. Cite the capture file and packet numbers in your <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> notes.<br>
-        <a href="https://github.com/HendrikReh/fireshark/blob/master/LICENSE">Noncommercial license</a>
+        <a href="https://hendrikreh.github.io/fireshark/">Fireshark website</a> · <a href="https://github.com/HendrikReh/fireshark/blob/master/LICENSE">Noncommercial license</a>
       </td>
     </tr>
     <tr>
@@ -116,7 +116,7 @@
     <tr>
       <td>
         <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#2-first-steps">Organize a RAW photo library</a> on your Mac without moving the originals. Browse smart previews while your drive is disconnected.<br>
-        <a href="https://github.com/HendrikReh/Folio/blob/main/LICENSE">Noncommercial license</a>
+        <a href="https://hendrikreh.github.io/Folio/">Folio website</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/LICENSE">Noncommercial license</a>
       </td>
     </tr>
   </tbody>
