@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title">
+  <title id="title">Cybersecurity</title>
+  <style>
+    @media (max-width: 540px) {
+      text { font-size: 57px; transform: translateY(4px) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#071326"/>
+      <stop offset="0.35" stop-color="#123751"/>
+      <stop offset="0.65" stop-color="#2d868a"/>
+      <stop offset="0.85" stop-color="#ed7863"/>
+      <stop offset="1" stop-color="#1a3349"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop offset="0" stop-color="#091725"/>
+      <stop offset=".45" stop-color="#0b1c2b"/>
+      <stop offset=".59" stop-color="#0b1c2b" stop-opacity=".94"/>
+      <stop offset=".8" stop-color="#0b1c2b" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#48dbcf" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#48dbcf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="disc" x2="0" y2="1">
+      <stop stop-color="#b9fff0"/>
+      <stop offset="1" stop-color="#51decc"/>
+    </linearGradient>
+    <pattern id="windows" width="12" height="14" patternUnits="userSpaceOnUse">
+      <path stroke="#50c5c6" stroke-width="2" d="M1 3h4m2 0h3m-9 5h3"/>
+      <path stroke="#ff9975" stroke-width="2" d="M7 11h3"/>
+    </pattern>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1200v132H0z"/>
+  <!-- A network above the night skyline -->
+  <ellipse cx="985" cy="68" rx="149" ry="97" fill="url(#glow)" opacity=".55"/>
+  <circle cx="985" cy="60" r="44" fill="url(#disc)"/>
+  <path fill="#204961" d="M559 75l107-35 42 13 42-4 38 15 43-16 51 24 31-6 34 12 34 2 19-9 34-1 35-18 25 6 36-12 70 19v51H559z"/>
+  <path fill="#122f47" d="M561 112V82l101-21 73-3 15 17 45-7 32 9 35-8 43 14 65 6 29-8 35 6 32-19 35 6 48-21 51 5v54z"/>
+  <g fill="#0c2539">
+    <path d="M641 107V74h49V48h35v35h46V60h20v27h7V77h28v18h34V65h17v24h25V72h16v13h14V72h18v15h9V61h15v32h25V77h22v4h14V63h22v25h14V53h18v7h20v31h8V71h36V41h24v34h13v34z"/>
+    <path d="M1050 107l1-60 15-9 15 9 1 60zM905 92l8-47 7 47z"/>
+  </g>
+  <path fill="#071624" d="M600 107V84h79V60h57v26h54v-9h16V49h9v-9h18v9h8v45h14V80h13v-9h17v24h19l7-21h-5v-6h7l4-45 5 45h7v6h-5l7 21h16V82h25v12h19V74h11V58h20v36h11V83h10v-8h14v18h40V73h16V42h11V32h21v53h8V63h26V47h21v60z"/>
+  <path fill="url(#windows)" opacity=".84" d="M811 53h21v46h-21zm49 32h6v14h-6zm11-10h11v24h-11zm78 11h19v13h-19zm57-23h12v36h-12zm47-10h23v18h-23zm64-7h23v50h-23zm41 21h17v30h-17zm25-17h11v36h-11z"/>
+  <path stroke="#ff775c" stroke-width="2" d="M917 19v6m-10 45h21m137-37v7m-13 8 14-8 13 8m44-14h20"/>
+  <path fill="#092132" d="M600 107h600v25H600z"/>
+  <path stroke="#2e8992" stroke-width="2" d="M760 111h120m-90 6h32m-10 7h41m24-10h62m-87 5h56m52-8h74m-94 5h65m7 6h30m16-9h95m-45 6h72m-85 7h19m13-14h53"/>
+  <path stroke="#ff8566" stroke-width="2" d="M852 110h26m28 0h20m-14 3h17m-23 4h13m2 4h10m-21 6h9m131-17h35m-23 4h18m-28 4h20m-2 5h10m41-12h25m-15 4h10"/>
+  <g fill="none" stroke="#52efcf" stroke-width="2">
+    <path d="M412 75h124l36-36h99l20-20h103l14 14h45l22-22h66l22 22h45l23-23h53l26 26h56l23-23h11"/>
+    <path opacity=".6" d="M552 85h76l34-34h79l25-25h20l17 17h62l23-23h17m128 2h46l25 25h76l20-20"/>
+    <g fill="#0c2937" stroke-width="3">
+      <circle cx="671" cy="39" r="5"/><circle cx="808" cy="33" r="5"/>
+      <circle cx="875" cy="11" r="5"/><circle cx="1008" cy="33" r="5"/>
+      <circle cx="1110" cy="36" r="5"/><circle cx="1166" cy="36" r="5"/>
+    </g>
+  </g>
+  <path fill="url(#ink)" d="M0 0h1200v132H0z"/>
+
+  <!-- Chapter mark and title -->
+  <g transform="translate(34 30)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path stroke="#50e4ca" d="M36 3Q51 13 65 13Q65 53 36 69Q7 53 7 13Q21 13 36 3Z"/>
+    <g stroke="#ff8062">
+      <path d="M27 32v-5a9 9 0 0 1 18 0v5"/>
+      <rect x="22" y="32" width="28" height="19" rx="4"/>
+      <path d="M36 40v3"/>
+    </g>
+  </g>
+  <text x="135" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-.8" fill="#fff3db">Cybersecurity</text>
+</svg>
