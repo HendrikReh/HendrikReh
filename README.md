@@ -50,7 +50,7 @@ How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh
         <a href="https://github.com/HendrikReh/fireshark"><img src="https://raw.githubusercontent.com/HendrikReh/fireshark/master/docs/assets/fireshark-logo.svg" width="40" height="40" alt=""><br><strong>Fireshark</strong></a>
       </td>
       <td>
-        Follow TCP conversations in a packet capture with the <a href="https://github.com/HendrikReh/fireshark#quick-start">Rust CLI</a> or query packets through the <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP server</a>.<br>
+        Follow TCP conversations in a packet capture with the <a href="https://github.com/HendrikReh/fireshark#quick-start">Rust CLI</a> or query packets through the <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP server</a>. In your own <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format (OKF)</a> pages, cite the capture file and packet numbers for each finding.<br>
         <a href="https://github.com/HendrikReh/fireshark/blob/master/LICENSE">Noncommercial license</a>
       </td>
     </tr>
