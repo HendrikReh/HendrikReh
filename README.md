@@ -44,6 +44,17 @@
         <a href="https://github.com/HendrikReh/neongammon/blob/main/docs/LICENSE-NONCOMMERCIAL.md">Noncommercial license for selected additions</a> · <a href="https://github.com/HendrikReh/neongammon/blob/main/LICENSE">MPL 2.0 for the engine and Python package</a>
       </td>
     </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/puretd"><img src="https://raw.githubusercontent.com/HendrikReh/puretd/main/docs/assets/puretd-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>PureTD</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        Train a backgammon network through self-play, compare models using the same dice rolls, and embed the Rust engine in your app.<br>
+        <a href="https://hendrikreh.github.io/puretd/">PureTD website</a> · <a href="https://github.com/HendrikReh/puretd/blob/main/LICENSE">MIT license for the engine</a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
