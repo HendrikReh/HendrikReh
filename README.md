@@ -28,7 +28,7 @@
     <tr>
       <td>
         Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards.<br>
-        <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
+        <a href="https://hendrikreh.github.io/neondojo/">NeonDojo website</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
         <a href="https://github.com/HendrikReh/neondojo/blob/main/LICENSE">Noncommercial license</a> · You may not use NeonDojo for paid instruction or to create materials for sale.
       </td>
     </tr>
@@ -40,7 +40,7 @@
     <tr>
       <td>
         Compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts from the Python API or CLI.<br>
-        <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">Model selection and move ranking</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
+        <a href="https://hendrikreh.github.io/neongammon/">NeonGammon website</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">Model selection and move ranking</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
         <a href="https://github.com/HendrikReh/neongammon/blob/main/docs/LICENSE-NONCOMMERCIAL.md">Noncommercial license for selected additions</a> · <a href="https://github.com/HendrikReh/neongammon/blob/main/LICENSE">MPL 2.0 for the engine and Python package</a>
       </td>
     </tr>
