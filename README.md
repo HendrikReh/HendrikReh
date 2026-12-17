@@ -81,7 +81,7 @@ How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh
         <a href="https://github.com/HendrikReh/BundleWalker"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="40" height="40" alt=""><br><strong>BundleWalker</strong></a>
       </td>
       <td>
-        <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/tutorial.md">Build a local wiki</a> from Markdown and plain text. Ask questions and follow citations back to the source.<br>
+        <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/tutorial.md">Build a local wiki</a> from Markdown and plain text. Edit <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format (OKF)</a> pages, ask questions, and follow citations back to the source.<br>
         <a href="https://github.com/HendrikReh/BundleWalker/blob/master/LICENSE">Noncommercial license</a>
       </td>
     </tr>
