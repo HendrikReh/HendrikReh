@@ -1,3 +1,5 @@
+![A 3–1 roll on a backgammon board, a camera lens framing a torii at sunset, and a MacBook showing code and a security shield.](assets/profile-banner.webp)
+
 # Hendrik Reh
 
 I like building native macOS apps and command-line tools using Rust, Swift, C++, and Python.
