@@ -18,13 +18,19 @@ How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh
       <td align="center">
         <a href="https://github.com/HendrikReh/neondojo"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="40" height="40" alt=""><br><strong>NeonDojo</strong></a>
       </td>
-      <td>Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards.</td>
+      <td>
+        Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards.<br>
+        <a href="https://github.com/HendrikReh/neondojo/blob/main/LICENSE">Noncommercial license</a> · You may not use NeonDojo for paid instruction or to create materials for sale.
+      </td>
     </tr>
     <tr>
       <td align="center">
         <a href="https://github.com/HendrikReh/neongammon"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="40" height="40" alt=""><br><strong>NeonGammon</strong></a>
       </td>
-      <td>Use the engine’s Python API or CLI to compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts.</td>
+      <td>
+        Use the engine’s Python API or CLI to compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts.<br>
+        <a href="https://github.com/HendrikReh/neongammon/blob/main/docs/LICENSE-NONCOMMERCIAL.md">Noncommercial license for selected additions</a> · <a href="https://github.com/HendrikReh/neongammon/blob/main/LICENSE">MPL 2.0 for the engine and Python package</a>
+      </td>
     </tr>
   </tbody>
 </table>
@@ -43,13 +49,19 @@ How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh
       <td align="center">
         <a href="https://github.com/HendrikReh/fireshark"><img src="https://raw.githubusercontent.com/HendrikReh/fireshark/master/docs/assets/fireshark-logo.svg" width="40" height="40" alt=""><br><strong>Fireshark</strong></a>
       </td>
-      <td>Follow TCP conversations in a packet capture with the <a href="https://github.com/HendrikReh/fireshark#quick-start">Rust CLI</a> or query packets through the <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP server</a>.</td>
+      <td>
+        Follow TCP conversations in a packet capture with the <a href="https://github.com/HendrikReh/fireshark#quick-start">Rust CLI</a> or query packets through the <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP server</a>.<br>
+        <a href="https://github.com/HendrikReh/fireshark/blob/master/LICENSE">Noncommercial license</a>
+      </td>
     </tr>
     <tr>
       <td align="center">
         <a href="https://github.com/HendrikReh/hopper_reverse_toolkit"><img src="https://raw.githubusercontent.com/HendrikReh/hopper_reverse_toolkit/master/docs/assets/hopper-logo.svg#svgView(viewBox(60,59,380,380))" width="40" height="40" alt=""><br><strong>Hopper Reverse Toolkit</strong></a>
       </td>
-      <td>Use Python to turn Hopper exports into <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/docs/generate_mermaid.md">Mermaid diagrams</a> and <a href="https://github.com/HendrikReh/hopper_reverse_toolkit#applying-annotations-inside-hopper">write annotations back to Hopper</a>.</td>
+      <td>
+        Use Python to turn Hopper exports into <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/docs/generate_mermaid.md">Mermaid diagrams</a> and <a href="https://github.com/HendrikReh/hopper_reverse_toolkit#applying-annotations-inside-hopper">write annotations back to Hopper</a>.<br>
+        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/LICENSE">Noncommercial license</a>
+      </td>
     </tr>
   </tbody>
 </table>
@@ -68,13 +80,19 @@ How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh
       <td align="center">
         <a href="https://github.com/HendrikReh/BundleWalker"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="40" height="40" alt=""><br><strong>BundleWalker</strong></a>
       </td>
-      <td><a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/tutorial.md">Build a local wiki</a> from Markdown and plain text. Ask questions and follow citations back to the source.</td>
+      <td>
+        <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/tutorial.md">Build a local wiki</a> from Markdown and plain text. Ask questions and follow citations back to the source.<br>
+        <a href="https://github.com/HendrikReh/BundleWalker/blob/master/LICENSE">Noncommercial license</a>
+      </td>
     </tr>
     <tr>
       <td align="center">
         <a href="https://github.com/HendrikReh/Folio"><img src="https://raw.githubusercontent.com/HendrikReh/Folio/main/Branding/AppIcon.svg#svgView(viewBox(100,100,824,824))" width="40" height="40" alt=""><br><strong>Folio</strong></a>
       </td>
-      <td><a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#2-first-steps">Organize a RAW photo library</a> on your Mac without moving the originals. Browse smart previews while your drive is disconnected.</td>
+      <td>
+        <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#2-first-steps">Organize a RAW photo library</a> on your Mac without moving the originals. Browse smart previews while your drive is disconnected.<br>
+        <a href="https://github.com/HendrikReh/Folio/blob/main/LICENSE">Noncommercial license</a>
+      </td>
     </tr>
   </tbody>
 </table>
