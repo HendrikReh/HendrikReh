@@ -19,19 +19,23 @@ How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hen
 <table>
   <tbody>
     <tr>
-      <td align="center" width="22%">
-        <a href="https://github.com/HendrikReh/neondojo"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="48" height="48" alt=""><br><strong>Neon<wbr>Dojo</strong></a>
-      </td>
-      <td width="900">
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/neondojo"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonDojo</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
         Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards.<br>
         <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
         <a href="https://github.com/HendrikReh/neondojo/blob/main/LICENSE">Noncommercial license</a> · You may not use NeonDojo for paid instruction or to create materials for sale.
       </td>
     </tr>
     <tr>
-      <td align="center">
-        <a href="https://github.com/HendrikReh/neongammon"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="48" height="48" alt=""><br><strong>Neon<wbr>Gammon</strong></a>
-      </td>
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/neongammon"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonGammon</strong></a>
+      </th>
+    </tr>
+    <tr>
       <td>
         Compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts from the Python API or CLI.<br>
         <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">Model selection and move ranking</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
@@ -46,18 +50,22 @@ How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hen
 <table>
   <tbody>
     <tr>
-      <td align="center" width="22%">
-        <a href="https://github.com/HendrikReh/fireshark"><img src="https://raw.githubusercontent.com/HendrikReh/fireshark/master/docs/assets/fireshark-logo.svg" width="48" height="48" alt=""><br><strong>Fireshark</strong></a>
-      </td>
-      <td width="900">
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/fireshark"><img src="https://raw.githubusercontent.com/HendrikReh/fireshark/master/docs/assets/fireshark-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Fireshark</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
         Follow a TCP conversation with the <a href="https://github.com/HendrikReh/fireshark#quick-start">Rust CLI</a> or query a capture through the <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP server</a>. Cite the capture file and packet numbers in your <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> notes.<br>
         <a href="https://github.com/HendrikReh/fireshark/blob/master/LICENSE">Noncommercial license</a>
       </td>
     </tr>
     <tr>
-      <td align="center">
-        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit"><img src="https://raw.githubusercontent.com/HendrikReh/hopper_reverse_toolkit/master/docs/assets/hopper-logo.svg#svgView(viewBox(60,59,380,380))" width="48" height="48" alt=""><br><strong>Hopper Reverse Toolkit</strong></a>
-      </td>
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit"><img src="https://raw.githubusercontent.com/HendrikReh/hopper_reverse_toolkit/master/docs/assets/hopper-logo.svg#svgView(viewBox(60,59,380,380))" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Hopper Reverse Toolkit</strong></a>
+      </th>
+    </tr>
+    <tr>
       <td>
         Use Python to turn Hopper exports into <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/docs/generate_mermaid.md">Mermaid diagrams</a> and <a href="https://github.com/HendrikReh/hopper_reverse_toolkit#applying-annotations-inside-hopper">write annotations back to Hopper</a>. Document how functions call each other in <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> pages.<br>
         <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/LICENSE">Noncommercial license</a>
@@ -71,18 +79,22 @@ How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hen
 <table>
   <tbody>
     <tr>
-      <td align="center" width="22%">
-        <a href="https://github.com/HendrikReh/BundleWalker"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="48" height="48" alt=""><br><strong>Bundle<wbr>Walker</strong></a>
-      </td>
-      <td width="900">
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/BundleWalker"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>BundleWalker</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
         <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/tutorial.md">Build a local wiki</a> from Markdown and plain text. Edit <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> pages, ask questions, and follow citations to the source.<br>
         <a href="https://github.com/HendrikReh/BundleWalker/blob/master/LICENSE">Noncommercial license</a>
       </td>
     </tr>
     <tr>
-      <td align="center">
-        <a href="https://github.com/HendrikReh/Folio"><img src="https://raw.githubusercontent.com/HendrikReh/Folio/main/Branding/AppIcon.svg#svgView(viewBox(100,100,824,824))" width="48" height="48" alt=""><br><strong>Folio</strong></a>
-      </td>
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/Folio"><img src="https://raw.githubusercontent.com/HendrikReh/Folio/main/Branding/AppIcon.svg#svgView(viewBox(100,100,824,824))" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Folio</strong></a>
+      </th>
+    </tr>
+    <tr>
       <td>
         <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#2-first-steps">Organize a RAW photo library</a> on your Mac without moving the originals. Browse smart previews while your drive is disconnected.<br>
         <a href="https://github.com/HendrikReh/Folio/blob/main/LICENSE">Noncommercial license</a>
