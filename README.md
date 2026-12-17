@@ -7,12 +7,16 @@
 </p>
 
 <p align="center">
-  <a href="#backgammon-on-apple-silicon">Backgammon</a> ·
-  <a href="#cybersecurity">Security</a> ·
-  <a href="#notes-and-photos">Notes &amp; photos</a>
+  <a href="#user-content-backgammon-on-apple-silicon">Backgammon</a> ·
+  <a href="#user-content-cybersecurity">Security</a> ·
+  <a href="#user-content-notes-and-photos">Notes &amp; photos</a>
 </p>
 
-<h2><a name="backgammon-on-apple-silicon"><img src="assets/backgammon.svg" width="100%" align="top" alt="Backgammon on Apple Silicon"></a></h2>
+<!-- Leave room for the sticky profile tabs above each linked heading. -->
+<h2>
+  <a name="backgammon-on-apple-silicon"></a><br><br>
+  <img src="assets/backgammon.svg" width="100%" align="top" alt="Backgammon on Apple Silicon">
+</h2>
 
 How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hendrikreh.github.io/neondojo/user-guide/#your-first-decision) or [rank the moves with NeonGammon](https://hendrikreh.github.io/neongammon/#analyze-a-decision).
 
@@ -45,7 +49,10 @@ How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hen
   </tbody>
 </table>
 
-<h2><a name="cybersecurity"><img src="assets/cybersecurity.svg" width="100%" align="top" alt="Cybersecurity"></a></h2>
+<h2>
+  <a name="cybersecurity"></a><br><br>
+  <img src="assets/cybersecurity.svg" width="100%" align="top" alt="Cybersecurity">
+</h2>
 
 <table>
   <tbody>
@@ -74,7 +81,10 @@ How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hen
   </tbody>
 </table>
 
-<h2><a name="notes-and-photos"><img src="assets/notes-and-photos.svg" width="100%" align="top" alt="Notes and photos"></a></h2>
+<h2>
+  <a name="notes-and-photos"></a><br><br>
+  <img src="assets/notes-and-photos.svg" width="100%" align="top" alt="Notes and photos">
+</h2>
 
 <table>
   <tbody>
@@ -103,4 +113,4 @@ How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hen
   </tbody>
 </table>
 
-<p align="center"><a href="#hendrik-reh">↑ Back to top</a></p>
+<p align="center"><a href="#top">↑ Back to top</a></p>
