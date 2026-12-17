@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title">
   <title id="title">Backgammon on Apple Silicon</title>
+  <style>
+    @media (max-width: 540px) {
+      text { font-size: 57px; transform: translateY(4px) }
+    }
+  </style>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop offset="0" stop-color="#15304a"/>
@@ -62,7 +67,7 @@
   <g transform="translate(34 30)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <g transform="rotate(-13 23 25)">
       <rect x="3" y="4" width="42" height="42" rx="8" stroke="#ff8062"/>
-      <path d="M14 15h.1M24 25h.1M34 35h.1" stroke="#ff8062" stroke-width="7"/>
+      <path d="M14 35h.1M24 25h.1M34 15h.1" stroke="#ff8062" stroke-width="7"/>
     </g>
     <g transform="rotate(12 52 47)">
       <rect x="31" y="26" width="42" height="42" rx="8" fill="#0a1826" stroke="#50e4ca"/>

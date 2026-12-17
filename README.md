@@ -3,24 +3,24 @@
 <h1 align="center">Hendrik Reh</h1>
 
 <p align="center">
-  I build native macOS apps and command-line tools with <strong>Rust</strong>, <strong>Swift</strong>, <strong>C++</strong>, and <strong>Python</strong>.
+  I build native macOS apps and CLI tools in <strong>Rust</strong>, <strong>Swift</strong>, <strong>C++</strong>, and <strong>Python</strong>.
 </p>
 
 <p align="center">
   <a href="#backgammon-on-apple-silicon">Backgammon</a> ·
-  <a href="#cybersecurity">Cybersecurity</a> ·
-  <a href="#notes-and-photos">Notes and photos</a>
+  <a href="#cybersecurity">Security</a> ·
+  <a href="#notes-and-photos">Notes &amp; photos</a>
 </p>
 
-<h2><a name="backgammon-on-apple-silicon"></a><img src="assets/backgammon.svg" width="100%" alt="Backgammon on Apple Silicon"></h2>
+<h2><a name="backgammon-on-apple-silicon"><img src="assets/backgammon.svg" width="100%" alt="Backgammon on Apple Silicon"></a></h2>
 
-How would you play the banner’s **3–1**? [Try it in NeonDojo](https://hendrikreh.github.io/neondojo/user-guide/#your-first-decision) or [rank the moves with NeonGammon](https://hendrikreh.github.io/neongammon/#analyze-a-decision).
+How would you play the **3–1** in the banner? [Try it in NeonDojo](https://hendrikreh.github.io/neondojo/user-guide/#your-first-decision) or [rank the moves with NeonGammon](https://hendrikreh.github.io/neongammon/#analyze-a-decision).
 
 <table>
   <tbody>
     <tr>
       <td align="center" width="22%">
-        <a href="https://github.com/HendrikReh/neondojo"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="48" height="48" alt=""><br><strong>NeonDojo</strong></a>
+        <a href="https://github.com/HendrikReh/neondojo"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="48" height="48" alt=""><br><strong>Neon<wbr>Dojo</strong></a>
       </td>
       <td width="900">
         Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards.<br>
@@ -30,18 +30,18 @@ How would you play the banner’s **3–1**? [Try it in NeonDojo](https://hendri
     </tr>
     <tr>
       <td align="center">
-        <a href="https://github.com/HendrikReh/neongammon"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="48" height="48" alt=""><br><strong>NeonGammon</strong></a>
+        <a href="https://github.com/HendrikReh/neongammon"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="48" height="48" alt=""><br><strong>Neon<wbr>Gammon</strong></a>
       </td>
       <td>
         Compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts from the Python API or CLI.<br>
-        <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">How the engine selects a model and ranks moves</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
+        <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">Model selection and move ranking</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
         <a href="https://github.com/HendrikReh/neongammon/blob/main/docs/LICENSE-NONCOMMERCIAL.md">Noncommercial license for selected additions</a> · <a href="https://github.com/HendrikReh/neongammon/blob/main/LICENSE">MPL 2.0 for the engine and Python package</a>
       </td>
     </tr>
   </tbody>
 </table>
 
-<h2><a name="cybersecurity"></a><img src="assets/cybersecurity.svg" width="100%" alt="Cybersecurity"></h2>
+<h2><a name="cybersecurity"><img src="assets/cybersecurity.svg" width="100%" alt="Cybersecurity"></a></h2>
 
 <table>
   <tbody>
@@ -66,13 +66,13 @@ How would you play the banner’s **3–1**? [Try it in NeonDojo](https://hendri
   </tbody>
 </table>
 
-<h2><a name="notes-and-photos"></a><img src="assets/notes-and-photos.svg" width="100%" alt="Notes and photos"></h2>
+<h2><a name="notes-and-photos"><img src="assets/notes-and-photos.svg" width="100%" alt="Notes and photos"></a></h2>
 
 <table>
   <tbody>
     <tr>
       <td align="center" width="22%">
-        <a href="https://github.com/HendrikReh/BundleWalker"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="48" height="48" alt=""><br><strong>BundleWalker</strong></a>
+        <a href="https://github.com/HendrikReh/BundleWalker"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="48" height="48" alt=""><br><strong>Bundle<wbr>Walker</strong></a>
       </td>
       <td width="900">
         <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/tutorial.md">Build a local wiki</a> from Markdown and plain text. Edit <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> pages, ask questions, and follow citations to the source.<br>
