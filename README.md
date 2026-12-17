@@ -59,7 +59,7 @@ How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh
         <a href="https://github.com/HendrikReh/hopper_reverse_toolkit"><img src="https://raw.githubusercontent.com/HendrikReh/hopper_reverse_toolkit/master/docs/assets/hopper-logo.svg#svgView(viewBox(60,59,380,380))" width="40" height="40" alt=""><br><strong>Hopper Reverse Toolkit</strong></a>
       </td>
       <td>
-        Use Python to turn Hopper exports into <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/docs/generate_mermaid.md">Mermaid diagrams</a> and <a href="https://github.com/HendrikReh/hopper_reverse_toolkit#applying-annotations-inside-hopper">write annotations back to Hopper</a>.<br>
+        Use Python to turn Hopper exports into <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/docs/generate_mermaid.md">Mermaid diagrams</a> and <a href="https://github.com/HendrikReh/hopper_reverse_toolkit#applying-annotations-inside-hopper">write annotations back to Hopper</a>. On your own <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format (OKF)</a> pages, explain how the functions in a call graph work together.<br>
         <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/LICENSE">Noncommercial license</a>
       </td>
     </tr>
