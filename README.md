@@ -22,7 +22,7 @@
   <tbody>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/neondojo"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonDojo</strong></a>
+        <a href="https://hendrikreh.github.io/neondojo/"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonDojo</strong></a>
       </th>
     </tr>
     <tr>
@@ -34,7 +34,7 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/neongammon"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonGammon</strong></a>
+        <a href="https://hendrikreh.github.io/neongammon/"><img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonGammon</strong></a>
       </th>
     </tr>
     <tr>
@@ -46,7 +46,7 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/puretd"><img src="https://raw.githubusercontent.com/HendrikReh/puretd/main/docs/assets/puretd-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>PureTD</strong></a>
+        <a href="https://hendrikreh.github.io/puretd/"><img src="https://raw.githubusercontent.com/HendrikReh/puretd/main/docs/assets/puretd-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>PureTD</strong></a>
       </th>
     </tr>
     <tr>
@@ -67,7 +67,7 @@
   <tbody>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/fireshark"><img src="https://raw.githubusercontent.com/HendrikReh/fireshark/master/docs/assets/fireshark-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Fireshark</strong></a>
+        <a href="https://hendrikreh.github.io/fireshark/"><img src="https://raw.githubusercontent.com/HendrikReh/fireshark/master/docs/assets/fireshark-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Fireshark</strong></a>
       </th>
     </tr>
     <tr>
@@ -78,7 +78,7 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit"><img src="https://raw.githubusercontent.com/HendrikReh/hopper_reverse_toolkit/master/docs/assets/hopper-logo.svg#svgView(viewBox(60,59,380,380))" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Hopper Reverse Toolkit</strong></a>
+        <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/"><img src="https://raw.githubusercontent.com/HendrikReh/hopper_reverse_toolkit/master/docs/assets/hopper-logo.svg#svgView(viewBox(60,59,380,380))" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Hopper Reverse Toolkit</strong></a>
       </th>
     </tr>
     <tr>
@@ -99,7 +99,7 @@
   <tbody>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/BundleWalker"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>BundleWalker</strong></a>
+        <a href="https://hendrikreh.github.io/BundleWalker/"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>BundleWalker</strong></a>
       </th>
     </tr>
     <tr>
@@ -110,7 +110,7 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/Folio"><img src="https://raw.githubusercontent.com/HendrikReh/Folio/main/Branding/AppIcon.svg#svgView(viewBox(100,100,824,824))" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Folio</strong></a>
+        <a href="https://hendrikreh.github.io/Folio/"><img src="https://raw.githubusercontent.com/HendrikReh/Folio/main/Branding/AppIcon.svg#svgView(viewBox(100,100,824,824))" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Folio</strong></a>
       </th>
     </tr>
     <tr>
