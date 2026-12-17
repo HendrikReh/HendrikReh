@@ -115,7 +115,7 @@
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#2-first-steps">Organize a RAW photo library</a> on your Mac without moving the originals. Browse smart previews while your drive is disconnected.<br>
+        <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#2-first-steps">Organize a RAW photo library</a> on your Mac without moving the originals. Browse smart previews while your drive is disconnected. Explore the <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format (OKF)</a> pages on <a href="https://github.com/HendrikReh/Folio/blob/main/knowledge/index.md">importing photos, reviewing duplicates, and restoring backups</a>.<br>
         <a href="https://github.com/HendrikReh/Folio/blob/main/LICENSE">Noncommercial license</a>
       </td>
     </tr>
