@@ -19,7 +19,7 @@ How would you play an opening **3–1**? [Try it in NeonDojo](https://hendrikreh
         <a href="https://github.com/HendrikReh/neondojo"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="40" height="40" alt=""><br><strong>NeonDojo</strong></a>
       </td>
       <td>
-        Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards.<br>
+        Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards. Browse the <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format (OKF)</a> pages on <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">engine decisions and match ratings</a>.<br>
         <a href="https://github.com/HendrikReh/neondojo/blob/main/LICENSE">Noncommercial license</a> · You may not use NeonDojo for paid instruction or to create materials for sale.
       </td>
     </tr>
