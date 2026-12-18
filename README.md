@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  My four macOS apps — NeonDojo, Fireshark, Hopper Investigations, and Folio — are <strong>signed with Developer ID and notarized by Apple</strong>.
+</p>
+
+<p align="center">
   <a href="#user-content-backgammon-on-apple-silicon">Backgammon</a> ·
   <a href="#user-content-cybersecurity">Security</a> ·
   <a href="#user-content-notes-and-photos">Notes &amp; photos</a>
@@ -28,7 +32,7 @@
     <tr>
       <td>
         Play against NeonGammon or PureTD on your Mac. Compare two moves by giving your opponent the same roll on both boards. Save tricky decisions as flashcards or ask for an AI practice plan.<br>
-        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.11.0">Download v2.11.0</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
+        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">Download v2.12.0</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
       </td>
     </tr>
     <tr>
