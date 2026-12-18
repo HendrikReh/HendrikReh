@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  My four macOS apps — NeonDojo, Fireshark, Hopper Investigations, and Folio — are <strong>signed with Developer ID and notarized by Apple</strong>.
-</p>
-
-<p align="center">
   <a href="#user-content-backgammon-on-apple-silicon">Backgammon</a> ·
   <a href="#user-content-cybersecurity">Security</a> ·
   <a href="#user-content-notes-and-photos">Notes &amp; photos</a>
