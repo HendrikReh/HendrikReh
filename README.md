@@ -83,7 +83,8 @@
     </tr>
     <tr>
       <td>
-        Use Python to turn Hopper exports into <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/docs/generate_mermaid.md">Mermaid diagrams</a> and <a href="https://github.com/HendrikReh/hopper_reverse_toolkit#applying-annotations-inside-hopper">write annotations back to Hopper</a>. Document how functions call each other in <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> pages.<br>
+        Trace calls and explain which return values can occur together on Apple Silicon. In <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html">Hopper Investigations for macOS</a>, compare arm64 and arm64e slices, inspect Mach-O <code>.o</code> relocations and verify saved evidence. Use <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html">Ask About This</a> to resume a case in Codex or Claude Code through MCP.<br>
+        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/releases/tag/v2.2.0">Download v2.2.0</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit">Source</a> ·
         <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/LICENSE">Noncommercial license</a>
       </td>
     </tr>
