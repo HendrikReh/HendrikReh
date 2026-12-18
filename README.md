@@ -27,9 +27,8 @@
     </tr>
     <tr>
       <td>
-        Play against several engines on your Mac. Review a match, compare moves, and turn tricky positions into spaced-repetition flashcards.<br>
-        <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
-        <a href="https://github.com/HendrikReh/neondojo/blob/main/LICENSE">Noncommercial license</a> · You may not use NeonDojo for paid instruction or to create materials for sale.
+        Play against NeonGammon or PureTD on your Mac. Compare two moves by giving your opponent the same roll on both boards. Save tricky decisions as flashcards or ask for an AI practice plan.<br>
+        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.11.0">Download v2.11.0</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
       </td>
     </tr>
     <tr>
@@ -39,9 +38,8 @@
     </tr>
     <tr>
       <td>
-        Compare checker plays, evaluate doubling decisions, and run Monte Carlo rollouts from the Python API or CLI.<br>
-        <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">Model selection and move ranking</a> · <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a><br>
-        <a href="https://github.com/HendrikReh/neongammon/blob/main/docs/LICENSE-NONCOMMERCIAL.md">Noncommercial license for selected additions</a> · <a href="https://github.com/HendrikReh/neongammon/blob/main/LICENSE">MPL 2.0 for the engine and Python package</a>
+        Use the C++ engine to rank checker plays and decide when to double. Check a position from the command line, then run Monte Carlo rollouts or simulate a full match in Python.<br>
+        <a href="https://github.com/HendrikReh/neongammon/releases/tag/v5.0.0">Python wheels v5.0.0</a> · <a href="https://github.com/HendrikReh/neongammon">Source</a> · <a href="https://hendrikreh.github.io/neongammon/api/">Python API</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">Model selection and move ranking</a>
       </td>
     </tr>
     <tr>
@@ -51,8 +49,8 @@
     </tr>
     <tr>
       <td>
-        Train a backgammon network through self-play, compare models using the same dice rolls, and embed the Rust engine in your app.<br>
-        <a href="https://github.com/HendrikReh/puretd/blob/main/LICENSE">MIT license for the engine</a>
+        PureTD learns when to double, take or pass by playing against itself. Track training in a local dashboard and compare models using the same dice rolls. The Rust engine evaluates positions in batches on Apple Silicon.<br>
+        <a href="https://github.com/HendrikReh/puretd/releases/tag/v0.1.6">Download v0.1.6</a> · <a href="https://github.com/HendrikReh/puretd">Source</a> · <a href="https://hendrikreh.github.io/puretd/getting-started/">First training run</a> · <a href="https://github.com/HendrikReh/puretd#current-models-and-results">Models and results</a>
       </td>
     </tr>
   </tbody>
@@ -72,8 +70,8 @@
     </tr>
     <tr>
       <td>
-        Follow a TCP conversation with the <a href="https://github.com/HendrikReh/fireshark#quick-start">Rust CLI</a> or query a capture through the <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP server</a>. Cite the capture file and packet numbers in your <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> notes.<br>
-        <a href="https://github.com/HendrikReh/fireshark/blob/master/LICENSE">Noncommercial license</a>
+        Open a pcap or pcapng file in the Mac app and filter packets by protocol, endpoint or observed process. Follow a TCP conversation in the Rust CLI or query the capture through the local MCP server.<br>
+        <a href="https://github.com/HendrikReh/fireshark/releases/tag/v1.0.0-rc.1">Mac release candidate v1.0.0-rc.1</a> · <a href="https://github.com/HendrikReh/fireshark/releases/tag/v0.9.0">Stable v0.9.0</a> · <a href="https://github.com/HendrikReh/fireshark">Source</a> · <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP setup</a>
       </td>
     </tr>
     <tr>
@@ -83,9 +81,8 @@
     </tr>
     <tr>
       <td>
-        Trace calls and explain which return values can occur together on Apple Silicon. In <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html">Hopper Investigations for macOS</a>, compare arm64 and arm64e slices, inspect Mach-O <code>.o</code> relocations and verify saved evidence. Use <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html">Ask About This</a> to resume a case in Codex or Claude Code through MCP.<br>
-        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/releases/tag/v2.2.0">Download v2.2.0</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit">Source</a> ·
-        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/blob/master/LICENSE">Noncommercial license</a>
+        Select a call in Hopper and trace which values a function can return together. In <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html">Hopper Investigations for macOS</a>, compare arm64 and arm64e code, inspect Mach-O relocations and verify reports against the original binary.<br>
+        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/releases/tag/v2.2.0">Download v2.2.0</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit">Source</a> · <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html">Ask About This in Codex or Claude Code</a>
       </td>
     </tr>
   </tbody>
@@ -105,8 +102,8 @@
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/tutorial.md">Build a local wiki</a> from Markdown and plain text. Edit <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> pages, ask questions, and follow citations to the source.<br>
-        <a href="https://github.com/HendrikReh/BundleWalker/blob/master/LICENSE">Noncommercial license</a>
+        Turn notes into a local Markdown wiki. Review proposed edits, explore <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> bundles offline and follow citations to the original text. The development build can restrict MCP access to pages with current, human-verified evidence.<br>
+        <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.8.0">Public beta v0.8.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access-on-master">Trusted agent access</a>
       </td>
     </tr>
     <tr>
@@ -116,8 +113,8 @@
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#2-first-steps">Organize a RAW photo library</a> on your Mac without moving the originals. Browse smart previews while your drive is disconnected.<br>
-        <a href="https://github.com/HendrikReh/Folio/blob/main/LICENSE">Noncommercial license</a>
+        Organize and edit RAW photos without moving the originals. Use luminosity masks to adjust just the highlights or shadows. When your drive is disconnected, keep editing with smart previews.<br>
+        <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.10.1">Download Mac app v0.10.1</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">Sky selection in the development build</a>
       </td>
     </tr>
   </tbody>
