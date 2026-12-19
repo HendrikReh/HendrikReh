@@ -27,8 +27,8 @@
     </tr>
     <tr>
       <td>
-        Play against NeonGammon or PureTD on your Mac. Compare two moves by giving your opponent the same roll on both boards. Save tricky decisions as flashcards or ask for an AI practice plan.<br>
-        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">Download v2.12.0</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
+        Play against NeonGammon or PureTD on your Apple Silicon M2+ Mac. Compare two moves by giving your opponent the same roll on both boards. Save tricky decisions as flashcards or ask for an AI practice plan.<br>
+        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v3.0.0">Download v3.0.0 (M2+)</a> · <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">v2.12.0 (M1)</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
       </td>
     </tr>
     <tr>
@@ -38,8 +38,8 @@
     </tr>
     <tr>
       <td>
-        Use the C++ engine to rank checker plays and decide when to double. Check a position from the command line, then run Monte Carlo rollouts or simulate a full match in Python.<br>
-        <a href="https://github.com/HendrikReh/neongammon/releases/tag/v5.0.0">Python wheels v5.0.0</a> · <a href="https://github.com/HendrikReh/neongammon">Source</a> · <a href="https://hendrikreh.github.io/neongammon/api/">Python API</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">Model selection and move ranking</a>
+        Use the Stage 13 direct-cubeful C++ engine on Apple Silicon M2+ to rank checker plays and decide when to double. Check a position from the command line, then run Monte Carlo rollouts or simulate a full match in Python.<br>
+        <a href="https://github.com/HendrikReh/neongammon/releases/tag/v6.0.0">Python wheels v6.0.0 (M2+)</a> · <a href="https://github.com/HendrikReh/neongammon">Source</a> · <a href="https://hendrikreh.github.io/neongammon/api/">Python API</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">Model selection and move ranking</a>
       </td>
     </tr>
     <tr>
@@ -113,8 +113,8 @@
     </tr>
     <tr>
       <td>
-        Turn notes into a local Markdown wiki. Review proposed edits, explore <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> bundles offline and follow citations to the original text. The development build can restrict MCP access to pages with current, human-verified evidence.<br>
-        <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.8.0">Public beta v0.8.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access-on-master">Trusted agent access</a>
+        Turn notes into a local Markdown wiki. Review proposed edits, explore <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> bundles offline, follow citations to the original text, and restrict MCP access to pages with current, human-verified evidence.<br>
+        <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.9.0">Public beta v0.9.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access">Trusted agent access</a>
       </td>
     </tr>
     <tr>
