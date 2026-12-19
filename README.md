@@ -49,8 +49,8 @@
     </tr>
     <tr>
       <td>
-        Import <code>.xg</code>, <code>.sgf</code>, <code>.mat</code> or <code>.bgf</code> matches and compare how local Apple Silicon (oMLX) and cloud LLMs explain checker plays. Hover moves in an explanation to verify legality on the board, grade blinded binary Pass/Fail traces and cluster failures into a Pass-All report.<br>
-        <a href="https://hendrikreh.github.io/NeonJudge/">Handbook</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/methodology/">Evaluation methodology</a> · <a href="https://hendrikreh.github.io/NeonJudge/providers/">Local oMLX &amp; board reps</a>
+        Import <code>.xg</code>, <code>.sgf</code>, <code>.mat</code> or <code>.bgf</code> matches to test how local Apple Silicon (oMLX) and cloud LLMs explain checker plays or choose moves blind across versioned prompts. Hover moves to check legality on the board, grade blinded Pass/Fail traces and calibrate binary LLM-as-Judges into Pass-All reports.<br>
+        <a href="https://github.com/HendrikReh/NeonJudge/releases/tag/v0.2.0">Release v0.2.0</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/">End-to-end walkthrough</a> · <a href="https://hendrikreh.github.io/NeonJudge/ml-engineer-guide/">ML engineer guide</a>
       </td>
     </tr>
     <tr>
