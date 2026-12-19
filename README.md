@@ -44,6 +44,17 @@
     </tr>
     <tr>
       <th align="left" width="1000">
+        <a href="https://hendrikreh.github.io/NeonJudge/"><img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonJudge</strong></a> <em>(experimental)</em>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        Import <code>.xg</code>, <code>.sgf</code>, <code>.mat</code> or <code>.bgf</code> matches and compare how local Apple Silicon (oMLX) and cloud LLMs explain checker plays. Hover moves in an explanation to verify legality on the board, grade blinded binary Pass/Fail traces and cluster failures into a Pass-All report.<br>
+        <a href="https://hendrikreh.github.io/NeonJudge/">Handbook</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/methodology/">Evaluation methodology</a> · <a href="https://hendrikreh.github.io/NeonJudge/providers/">Local oMLX &amp; board reps</a>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" width="1000">
         <a href="https://hendrikreh.github.io/puretd/"><img src="https://raw.githubusercontent.com/HendrikReh/puretd/main/docs/assets/puretd-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>PureTD</strong></a>
       </th>
     </tr>
@@ -51,17 +62,6 @@
       <td>
         PureTD learns when to double, take or pass by playing against itself. Track training in a local dashboard and compare models using the same dice rolls. The Rust engine evaluates positions in batches on Apple Silicon.<br>
         <a href="https://github.com/HendrikReh/puretd/releases/tag/v0.1.6">Download v0.1.6</a> · <a href="https://github.com/HendrikReh/puretd">Source</a> · <a href="https://hendrikreh.github.io/puretd/getting-started/">First training run</a> · <a href="https://github.com/HendrikReh/puretd#current-models-and-results">Models and results</a>
-      </td>
-    </tr>
-    <tr>
-      <th align="left" width="1000">
-        <a href="https://hendrikreh.github.io/NeonJudge/"><img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonJudge</strong></a>
-      </th>
-    </tr>
-    <tr>
-      <td>
-        Import <code>.xg</code>, <code>.sgf</code>, <code>.mat</code> or <code>.bgf</code> matches and compare how local Apple Silicon (oMLX) and cloud LLMs explain checker plays. Hover moves in an explanation to verify legality on the board, grade blinded binary Pass/Fail traces and cluster failures into a Pass-All report.<br>
-        <a href="https://hendrikreh.github.io/NeonJudge/">Handbook</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/methodology/">Evaluation methodology</a> · <a href="https://hendrikreh.github.io/NeonJudge/providers/">Local oMLX &amp; board reps</a>
       </td>
     </tr>
   </tbody>
