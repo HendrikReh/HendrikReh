@@ -44,7 +44,7 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://hendrikreh.github.io/NeonJudge/"><img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonJudge</strong></a> <em>(experimental)</em>
+        <a href="https://hendrikreh.github.io/NeonJudge/"><img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonJudge</strong></a>
       </th>
     </tr>
     <tr>
