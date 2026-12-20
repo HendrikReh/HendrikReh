@@ -49,8 +49,8 @@
     </tr>
     <tr>
       <td>
-        Test how local Apple Silicon (oMLX) and cloud LLMs explain checker plays or choose moves blind across versioned prompts and board representations. Catch illegal moves automatically, grade blinded Pass/Fail traces on an interactive board and calibrate binary LLM-as-Judges into Pass-All reports.<br>
-        <a href="https://github.com/HendrikReh/NeonJudge/releases/tag/v0.2.0">Release v0.2.0</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/">End-to-end walkthrough</a> · <a href="https://hendrikreh.github.io/NeonJudge/ml-engineer-guide/">ML engineer guide</a>
+        Test how local Apple Silicon (oMLX) and cloud LLMs explain checker plays or choose moves blind across versioned prompts and board representations — or import production traces directly from NeonDojo. Catch illegal moves and pip-math errors automatically, grade blinded Pass/Fail traces on an interactive board and calibrate binary LLM-as-Judges into Pass-All reports.<br>
+        <a href="https://github.com/HendrikReh/NeonJudge/releases/tag/v0.3.0">Release v0.3.0</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/">End-to-end walkthrough</a> · <a href="https://hendrikreh.github.io/NeonJudge/ml-engineer-guide/">ML engineer guide</a>
       </td>
     </tr>
     <tr>
