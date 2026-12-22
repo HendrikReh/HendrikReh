@@ -64,6 +64,17 @@
         <a href="https://github.com/HendrikReh/puretd/releases/tag/v0.1.7">Download v0.1.7</a> · <a href="https://github.com/HendrikReh/puretd">Source</a> · <a href="https://hendrikreh.github.io/puretd/getting-started/">First training run</a> · <a href="https://github.com/HendrikReh/puretd#current-models-and-results">Models and results</a>
       </td>
     </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/neondojo-intro"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonDojo Intro</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        Watch six neon scenes in 40 seconds, from a torii gate at sunrise to an opening 3–1 over a backgammon board. This demoscene intro for Apple Silicon Macs fits in 64 KiB: a single ARM64 assembly file draws every frame and synthesizes the soundtrack.<br>
+        <a href="https://github.com/HendrikReh/neondojo-intro/releases/tag/v1.0.0">Download v1.0.0</a> · <a href="https://github.com/HendrikReh/neondojo-intro/releases/download/v1.0.0/NeonDojo-Retina.mp4">Watch the MP4</a> · <a href="https://github.com/HendrikReh/neondojo-intro">Source</a> · <a href="https://github.com/HendrikReh/neondojo-intro#screenshots">Screenshots</a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
