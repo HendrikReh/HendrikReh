@@ -49,8 +49,8 @@
     </tr>
     <tr>
       <td>
-        Test how local Apple Silicon (oMLX) and cloud LLMs explain checker plays or choose moves blind across versioned prompts and board representations — or import production traces directly from NeonDojo. Catch illegal moves and pip-math errors automatically, grade blinded Pass/Fail traces on an interactive board and calibrate binary LLM-as-Judges into Pass-All reports.<br>
-        <a href="https://github.com/HendrikReh/NeonJudge/releases/tag/v0.3.0">Release v0.3.0</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/">End-to-end walkthrough</a> · <a href="https://hendrikreh.github.io/NeonJudge/ml-engineer-guide/">ML engineer guide</a>
+        Test how local Apple Silicon (oMLX) and cloud LLMs explain checker plays or choose moves blind across versioned prompts and board representations — or import production traces directly from NeonDojo. Catch illegal moves, pip-math errors and wrong hit or entry counts automatically, grade blinded Pass/Fail traces on an interactive board and calibrate binary LLM-as-Judges into Pass-All reports.<br>
+        <a href="https://github.com/HendrikReh/NeonJudge/releases/tag/v0.4.1">Release v0.4.1</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/">End-to-end walkthrough</a> · <a href="https://hendrikreh.github.io/NeonJudge/ml-engineer-guide/">ML engineer guide</a>
       </td>
     </tr>
     <tr>
@@ -61,7 +61,7 @@
     <tr>
       <td>
         PureTD learns when to double, take or pass by playing against itself. Track training in a local dashboard and compare models using the same dice rolls. The Rust engine evaluates positions in batches on Apple Silicon.<br>
-        <a href="https://github.com/HendrikReh/puretd/releases/tag/v0.1.6">Download v0.1.6</a> · <a href="https://github.com/HendrikReh/puretd">Source</a> · <a href="https://hendrikreh.github.io/puretd/getting-started/">First training run</a> · <a href="https://github.com/HendrikReh/puretd#current-models-and-results">Models and results</a>
+        <a href="https://github.com/HendrikReh/puretd/releases/tag/v0.1.7">Download v0.1.7</a> · <a href="https://github.com/HendrikReh/puretd">Source</a> · <a href="https://hendrikreh.github.io/puretd/getting-started/">First training run</a> · <a href="https://github.com/HendrikReh/puretd#current-models-and-results">Models and results</a>
       </td>
     </tr>
   </tbody>
@@ -93,7 +93,7 @@
     <tr>
       <td>
         Select a call in Hopper and trace which values a function can return together. In <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html">Hopper Investigations for macOS</a>, compare arm64 and arm64e code, inspect Mach-O relocations and verify reports against the original binary.<br>
-        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/releases/tag/v2.2.0">Download v2.2.0</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit">Source</a> · <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html">Ask About This in Codex or Claude Code</a>
+        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/releases/tag/v2.3.0">Download v2.3.0</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit">Source</a> · <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html">Ask About This in Codex or Claude Code</a>
       </td>
     </tr>
   </tbody>
@@ -113,8 +113,8 @@
     </tr>
     <tr>
       <td>
-        Turn notes into a local Markdown wiki. Review proposed edits, explore <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> bundles offline, follow citations to the original text, and restrict MCP access to pages with current, human-verified evidence.<br>
-        <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.9.0">Public beta v0.9.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access">Trusted agent access</a>
+        Turn notes into a local Markdown wiki. Review proposed edits, explore <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> bundles offline, follow citations to the original text, and restrict MCP access to pages with current, human-verified evidence. The web cockpit shows on every page whether a person has checked it.<br>
+        <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.10.0">Public beta v0.10.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access">Trusted agent access</a>
       </td>
     </tr>
     <tr>
