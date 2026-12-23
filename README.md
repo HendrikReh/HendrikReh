@@ -9,7 +9,8 @@
 <p align="center">
   <a href="#user-content-backgammon-on-apple-silicon">Backgammon</a> ·
   <a href="#user-content-cybersecurity">Security</a> ·
-  <a href="#user-content-notes-and-photos">Notes &amp; photos</a>
+  <a href="#user-content-notes-and-photos">Notes &amp; photos</a> ·
+  <a href="#user-content-family-tv">Family TV</a>
 </p>
 
 <!-- Leave room for the sticky profile tabs above each linked heading. -->
@@ -137,6 +138,27 @@
       <td>
         Organize and edit RAW photos without moving the originals. Use luminosity masks to adjust just the highlights or shadows. When your drive is disconnected, keep editing with smart previews.<br>
         <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.10.1">Download Mac app v0.10.1</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">Sky selection in the development build</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>
+  <a name="family-tv"></a><br><br>
+  <img src="assets/family-tv.svg" width="100%" align="top" alt="Family TV">
+</h2>
+
+<table>
+  <tbody>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/lauschbande"><img src="assets/lauschbande-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Lauschbande</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        Listen to the German children's station MausRadio on Apple TV while a witch, a fairy and a unicorn dance to the live audio. See what is on next, or press pause and everyone falls asleep. An unofficial project, not affiliated with the broadcaster WDR.<br>
+        <a href="https://github.com/HendrikReh/lauschbande">Source</a> · <a href="https://github.com/HendrikReh/lauschbande/blob/main/docs/screenshots/start.png">Screenshot</a> · <a href="https://github.com/HendrikReh/lauschbande#zu-testflight-hochladen">Install through TestFlight (German)</a>
       </td>
     </tr>
   </tbody>
