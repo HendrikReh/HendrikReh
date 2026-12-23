@@ -154,8 +154,8 @@
     </tr>
     <tr>
       <td>
-        A native RAW photo manager and editor for Apple Silicon Macs. Find a frame in a large library, develop it in color or black and white, and use luminosity masks to adjust just the highlights, midtones or shadows. Your originals stay in their folders, and smart previews let you keep working when a drive is disconnected.<br>
-        <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.10.1">Download Mac app v0.10.1</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">Sky selection in the development build</a>
+        A native RAW photo manager and editor for Apple Silicon Macs. Find a frame in a large library, develop it in color or black and white, and use masks to adjust just the sky, highlights, midtones or shadows. Your originals stay in their folders, and smart previews let you keep working when a drive is disconnected.<br>
+        <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.11.0">Download Mac app v0.11.0</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">What’s new</a>
       </td>
     </tr>
     <tr>
