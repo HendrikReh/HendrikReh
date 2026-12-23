@@ -30,7 +30,7 @@
     </tr>
     <tr>
       <td>
-        Play against NeonGammon or PureTD on your Apple Silicon M2+ Mac. Compare two moves by giving your opponent the same roll on both boards. Save tricky decisions as flashcards or ask for an AI practice plan.<br>
+        A backgammon study app for Apple Silicon M2+ Macs. Play a match against NeonGammon or PureTD, revisit a tough checker play or cube decision, then practice it as a flashcard. Try two moves side by side and give your opponent the same roll on both boards.<br>
         <a href="https://github.com/HendrikReh/neondojo/releases/tag/v3.0.0">Download v3.0.0 (M2+)</a> · <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">v2.12.0 (M1)</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
       </td>
     </tr>
@@ -41,7 +41,7 @@
     </tr>
     <tr>
       <td>
-        Use the Stage 13 direct-cubeful C++ engine on Apple Silicon M2+ to rank checker plays and decide when to double. Check a position from the command line, then run Monte Carlo rollouts or simulate a full match in Python.<br>
+        A neural backgammon engine that ranks moves and evaluates doubling decisions. Check a position from the command line, or use Python to run rollouts and simulate complete matches. This fork of <a href="https://github.com/markbgsage/bgsage">Open Sage</a> pairs a C++17 engine with Python bindings for Apple Silicon M2+.<br>
         <a href="https://github.com/HendrikReh/neongammon/releases/tag/v6.0.0">Python wheels v6.0.0 (M2+)</a> · <a href="https://github.com/HendrikReh/neongammon">Source</a> · <a href="https://hendrikreh.github.io/neongammon/api/">Python API</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/neongammon/index.md">Model selection and move ranking</a>
       </td>
     </tr>
@@ -52,7 +52,7 @@
     </tr>
     <tr>
       <td>
-        PureTD learns when to double, take or pass by playing against itself. Track training in a local dashboard and compare models using the same dice rolls. The Rust engine evaluates positions in batches on Apple Silicon.<br>
+        A backgammon AI that learns by playing against itself, without human game records. Its networks learn when to double, take or pass from the outcomes of money games. This fork of <a href="https://github.com/alexstrehl/puretd">Alexander Strehl’s PureTD</a> adds a Rust analysis engine, native C and MLX training tools, and a local dashboard for Apple Silicon Macs.<br>
         <a href="https://github.com/HendrikReh/puretd/releases/tag/v0.1.7">Download v0.1.7</a> · <a href="https://github.com/HendrikReh/puretd">Source</a> · <a href="https://hendrikreh.github.io/puretd/getting-started/">First training run</a> · <a href="https://github.com/HendrikReh/puretd#current-models-and-results">Models and results</a>
       </td>
     </tr>
@@ -75,7 +75,7 @@
     </tr>
     <tr>
       <td>
-        Turn notes into a local Markdown wiki. Review proposed edits, explore <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> bundles offline, follow citations to the original text, and restrict MCP access to pages with current, human-verified evidence. The web cockpit shows on every page whether a person has checked it.<br>
+        A local wiki for your agents. Turn notes into linked Markdown pages in <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a>, review each proposed change and check claims against the original text. Connect agents through the local MCP server, and require fresh, human-verified evidence before it returns a page.<br>
         <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.10.0">Public beta v0.10.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access">Trusted agent access</a>
       </td>
     </tr>
@@ -86,7 +86,7 @@
     </tr>
     <tr>
       <td>
-        Test how local Apple Silicon (oMLX) and cloud LLMs explain checker plays or choose moves blind across versioned prompts and board representations — or import production traces directly from <a href="https://hendrikreh.github.io/neondojo/">NeonDojo</a>. Catch illegal moves, pip-math errors and wrong hit or entry counts automatically, grade blinded Pass/Fail traces on an interactive board and calibrate binary LLM-as-Judges into Pass-All reports.<br>
+        A local-first evaluation and expert-review studio for testing which LLMs best analyze and explain backgammon checker plays. Import real matches or responses from <a href="https://hendrikreh.github.io/neondojo/">NeonDojo</a>, and compare local Apple Silicon (oMLX) and cloud models across prompts and board representations. Code checks catch errors such as illegal moves and wrong pip math, and blinded expert reviews calibrate an LLM judge.<br>
         <a href="https://github.com/HendrikReh/NeonJudge/releases/tag/v0.4.1">Release v0.4.1</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/">End-to-end walkthrough</a> · <a href="https://hendrikreh.github.io/NeonJudge/ml-engineer-guide/">ML engineer guide</a>
       </td>
     </tr>
@@ -109,8 +109,8 @@
     </tr>
     <tr>
       <td>
-        Open a pcap or pcapng file in the Mac app and filter packets by protocol, endpoint or observed process. Follow a TCP conversation in the Rust CLI or query the capture through the local MCP server.<br>
-        <a href="https://github.com/HendrikReh/fireshark/releases/tag/v1.0.0-rc.1">Mac release candidate v1.0.0-rc.1</a> · <a href="https://github.com/HendrikReh/fireshark/releases/tag/v0.9.0">Stable v0.9.0</a> · <a href="https://github.com/HendrikReh/fireshark">Source</a> · <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP setup</a>
+        A packet analyzer for Apple Silicon Macs. Inspect pcap and pcapng captures, trace a connection to an observed process and share evidence another analyst can verify. The SwiftUI viewer, Rust CLI and local MCP server use the same packet decoder.<br>
+        <a href="https://github.com/HendrikReh/fireshark/releases/tag/v1.0.0">Download v1.0.0 (macOS 26+)</a> · <a href="https://github.com/HendrikReh/fireshark/releases/tag/v1.0.0-rc.1">v1.0.0-rc.1 (macOS 14–15)</a> · <a href="https://github.com/HendrikReh/fireshark">Source</a> · <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP setup</a>
       </td>
     </tr>
     <tr>
@@ -120,8 +120,8 @@
     </tr>
     <tr>
       <td>
-        Select a call in Hopper and trace which values a function can return together. In <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html">Hopper Investigations for macOS</a>, compare arm64 and arm64e code, inspect Mach-O relocations and verify reports against the original binary.<br>
-        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/releases/tag/v2.3.0">Download v2.3.0</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit">Source</a> · <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html">Ask About This in Codex or Claude Code</a>
+        Hopper scripts and a native Mac app for answering questions about Apple Silicon binaries. Select a call, branch or memory access in Hopper, then follow the instructions behind each possible result. <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html">Hopper Investigations</a> keeps reports, evidence and notes together, compares arm64 and arm64e code and verifies findings against the original binary.<br>
+        <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/releases/tag/v2.4.0">Download v2.4.0</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit">Source</a> · <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html">Ask About This in Codex or Claude Code</a>
       </td>
     </tr>
     <tr>
@@ -131,8 +131,8 @@
     </tr>
     <tr>
       <td>
-        Scan a prompt locally for signs of prompt injection. Select a finding in the browser to highlight the exact words that triggered it. Run the same Rust scanner on chat transcripts from the terminal and use JSON reports and exit codes in CI.<br>
-        <a href="https://hendrikreh.github.io/llm-guard/#scanner">Try the scanner</a> · <a href="https://github.com/HendrikReh/llm-guard">Source</a> · <a href="https://hendrikreh.github.io/llm-guard/#install">Install the CLI</a> · <a href="https://github.com/HendrikReh/llm-guard/blob/main/docs/RULE_AUTHORING.md">Write your own rules</a>
+        A local prompt injection scanner for the terminal, desktop and browser. Scan a prompt or chat transcript to see the matching rules, the text that triggered them and the calculation behind each risk score. Use JSON reports and exit codes to route flagged inputs for review. This is a proof of concept, and a low score does not prove a prompt is safe.<br>
+        <a href="https://hendrikreh.github.io/llm-guard/#scanner">Try the scanner</a> · <a href="https://github.com/HendrikReh/llm-guard/releases/tag/v0.10.0">Download v0.10.0</a> · <a href="https://github.com/HendrikReh/llm-guard">Source</a> · <a href="https://hendrikreh.github.io/llm-guard/#install">Install with Homebrew</a> · <a href="https://github.com/HendrikReh/llm-guard/blob/main/docs/RULE_AUTHORING.md">Write your own rules</a>
       </td>
     </tr>
   </tbody>
@@ -154,7 +154,7 @@
     </tr>
     <tr>
       <td>
-        Organize and edit RAW photos without moving the originals. Use luminosity masks to adjust just the highlights or shadows. When your drive is disconnected, keep editing with smart previews.<br>
+        A native RAW photo manager and editor for Apple Silicon Macs. Find a frame in a large library, develop it in color or black and white, and use luminosity masks to adjust just the highlights, midtones or shadows. Your originals stay in their folders, and smart previews let you keep working when a drive is disconnected.<br>
         <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.10.1">Download Mac app v0.10.1</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">Sky selection in the development build</a>
       </td>
     </tr>
@@ -165,7 +165,7 @@
     </tr>
     <tr>
       <td>
-        Listen to the German children's station MausRadio on Apple TV while a witch, a fairy and a unicorn dance to the live audio. See what is on next, or press pause and everyone falls asleep. An unofficial project, not affiliated with the broadcaster WDR.<br>
+        An Apple TV app for the livestream of the German children’s station MausRadio. A unicorn, a fairy and a witch dance to the live audio in eight scenes that follow the seasons and holidays. See what is on next, or press pause and everyone falls asleep. An unofficial project, not affiliated with the broadcaster WDR.<br>
         <a href="https://github.com/HendrikReh/lauschbande">Source</a> · <a href="https://github.com/HendrikReh/lauschbande/blob/main/docs/screenshots/start.png">Screenshot</a> · <a href="https://github.com/HendrikReh/lauschbande#zu-testflight-hochladen">Install through TestFlight (German)</a>
       </td>
     </tr>
@@ -176,7 +176,7 @@
     </tr>
     <tr>
       <td>
-        Watch six neon scenes in 40 seconds, from a torii gate at sunrise to an opening 3–1 over a backgammon board. This demoscene intro for Apple Silicon Macs fits in 64 KiB: a single ARM64 assembly file draws every frame and synthesizes the soundtrack.<br>
+        A demoscene intro for Apple Silicon Macs with six scenes in 40 seconds and under 64 KiB. A single ARM64 assembly file draws every frame and synthesizes the stereo soundtrack. Playback needs no external images, fonts or audio files.<br>
         <a href="https://github.com/HendrikReh/neondojo-intro/releases/tag/v1.0.0">Download v1.0.0</a> · <a href="https://github.com/HendrikReh/neondojo-intro/releases/download/v1.0.0/NeonDojo-Retina.mp4">Watch the MP4</a> · <a href="https://github.com/HendrikReh/neondojo-intro">Source</a> · <a href="https://github.com/HendrikReh/neondojo-intro#screenshots">Screenshots</a>
       </td>
     </tr>
