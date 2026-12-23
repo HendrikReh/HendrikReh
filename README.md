@@ -98,7 +98,7 @@
   <img src="assets/security-and-reverse-engineering.svg" width="100%" align="top" alt="Security &amp; reverse engineering">
 </h2>
 
-<p>Packet forensics and binary analysis on Apple Silicon.</p>
+<p>Packet forensics, binary analysis and local prompt injection detection.</p>
 
 <table>
   <tbody>
@@ -122,6 +122,17 @@
       <td>
         Select a call in Hopper and trace which values a function can return together. In <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html">Hopper Investigations for macOS</a>, compare arm64 and arm64e code, inspect Mach-O relocations and verify reports against the original binary.<br>
         <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/releases/tag/v2.3.0">Download v2.3.0</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit">Source</a> · <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html">Ask About This in Codex or Claude Code</a>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://hendrikreh.github.io/llm-guard/"><img src="https://raw.githubusercontent.com/HendrikReh/llm-guard/main/site/llm-guard.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>LLM-Guard</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        Scan a prompt locally for signs of prompt injection. Select a finding in the browser to highlight the exact words that triggered it. Run the same Rust scanner on chat transcripts from the terminal and use JSON reports and exit codes in CI.<br>
+        <a href="https://hendrikreh.github.io/llm-guard/#scanner">Try the scanner</a> · <a href="https://github.com/HendrikReh/llm-guard">Source</a> · <a href="https://hendrikreh.github.io/llm-guard/#install">Install the CLI</a> · <a href="https://github.com/HendrikReh/llm-guard/blob/main/docs/RULE_AUTHORING.md">Write your own rules</a>
       </td>
     </tr>
   </tbody>
