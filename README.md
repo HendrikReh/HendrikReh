@@ -152,7 +152,7 @@
   <tbody>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/lauschbande"><img src="assets/lauschbande-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Lauschbande</strong></a>
+        <a href="https://hendrikreh.github.io/lauschbande/"><img src="assets/lauschbande-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Lauschbande</strong></a>
       </th>
     </tr>
     <tr>
