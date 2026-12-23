@@ -3,7 +3,7 @@
 <h1 align="center">Hendrik Reh</h1>
 
 <p align="center">
-  I build local-first AI, security tools and native apps for Apple Silicon.<br><strong>#Rust</strong>, <strong>#Swift</strong>, <strong>#C++</strong>, <strong>#Python</strong>.
+  I build local-first AI, security tools and native apps for Apple Silicon.<br><strong>#Rust</strong>, <strong>#Swift</strong>, <strong>#C++</strong>, <strong>#Python</strong>, <strong>#oMLX</strong>.
 </p>
 
 <p align="center">
