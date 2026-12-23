@@ -31,7 +31,7 @@
     <tr>
       <td>
         A backgammon study app for Apple Silicon M2+ Macs. Play a match against NeonGammon or PureTD, revisit a tough checker play or cube decision, then practice it as a flashcard. Try two moves side by side and give your opponent the same roll on both boards.<br>
-        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v3.1.1">Download v3.1.1 (M2+)</a> · <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">v2.12.0 (M1)</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
+        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v3.1.2">Download v3.1.2 (M2+)</a> · <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">v2.12.0 (M1)</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
       </td>
     </tr>
     <tr>
