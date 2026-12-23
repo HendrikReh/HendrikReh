@@ -31,7 +31,7 @@
     <tr>
       <td>
         A backgammon study app for Apple Silicon M2+ Macs. Play a match against NeonGammon or PureTD, revisit a tough checker play or cube decision, then practice it as a flashcard. Try two moves side by side and give your opponent the same roll on both boards.<br>
-        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v3.0.0">Download v3.0.0 (M2+)</a> · <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">v2.12.0 (M1)</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
+        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v3.1.0">Download v3.1.0 (M2+)</a> · <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">v2.12.0 (M1)</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
       </td>
     </tr>
     <tr>
@@ -76,7 +76,7 @@
     <tr>
       <td>
         A local wiki for your agents. Turn notes into linked Markdown pages in <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a>, review each proposed change and check claims against the original text. Connect agents through the local MCP server, and require fresh, human-verified evidence before it returns a page.<br>
-        <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.10.0">Public beta v0.10.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access">Trusted agent access</a>
+        <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.11.0">Public beta v0.11.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access">Trusted agent access</a>
       </td>
     </tr>
     <tr>
