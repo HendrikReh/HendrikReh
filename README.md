@@ -3,7 +3,7 @@
 <h1 align="center">Hendrik Reh</h1>
 
 <p align="center">
-  I build native macOS apps and CLI tools in <strong>Rust</strong>, <strong>Swift</strong>, <strong>C++</strong>, and <strong>Python</strong>.
+  I build local-first AI, security tools and native apps for Apple Silicon in <strong>Rust</strong>, <strong>Swift</strong>, <strong>C++</strong>, and <strong>Python</strong>.
 </p>
 
 <p align="center">
