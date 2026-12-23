@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title">
+  <title id="title">Apps &amp; creative code</title>
+  <style>
+    @media (max-width: 540px) {
+      text { font-size: 57px; transform: translateY(4px) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1236"/>
+      <stop offset=".38" stop-color="#3b2c73"/>
+      <stop offset=".66" stop-color="#ec6f8a"/>
+      <stop offset="1" stop-color="#ffbf85"/>
+    </linearGradient>
+    <linearGradient id="disc" x2="0" y2="1">
+      <stop stop-color="#ffe39a"/>
+      <stop offset="1" stop-color="#ff4f73"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff6f7d" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ff6f7d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x2="0" y2="1">
+      <stop stop-color="#2a1b5c"/>
+      <stop offset="1" stop-color="#0a1030"/>
+    </linearGradient>
+    <clipPath id="ground"><path d="M0 90h1200v42H0z"/></clipPath>
+    <clipPath id="sun"><path d="M900 0h170v62H900zM900 65h170v6H900zM900 75h170v5H900zM900 85h170v5H900z"/></clipPath>
+    <linearGradient id="ink">
+      <stop offset="0" stop-color="#091725"/>
+      <stop offset=".45" stop-color="#0b1c2b"/>
+      <stop offset=".59" stop-color="#0b1c2b" stop-opacity=".94"/>
+      <stop offset=".8" stop-color="#0b1c2b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1200v132H0z"/>
+  <path fill="#fff3db" d="M640 22h3v3h-3zM702 48h2v2h-2zM748 14h2v2h-2zM800 34h3v3h-3zM850 12h2v2h-2zM1096 38h2v2h-2zM1128 18h3v3h-3zM1160 46h2v2h-2zM1184 14h2v2h-2z"/>
+  <ellipse cx="985" cy="66" rx="170" ry="96" fill="url(#glow)"/>
+  <circle cx="985" cy="62" r="48" fill="url(#disc)" clip-path="url(#sun)"/>
+  <!-- Ridge and neon grid -->
+  <path fill="#1b1a4b" d="M600 90l60-22 44 12 56-34 40 24 34-10 46 30zM1050 90l44-26 30 14 40-32 36 18v26z"/>
+  <path fill="none" stroke="#ff8fa0" stroke-width="2" stroke-linejoin="round" d="M704 80l56-34 40 24 34-10 46 30M1050 90l44-26 30 14 40-32 36 18"/>
+  <g clip-path="url(#ground)">
+    <path fill="url(#floor)" d="M0 90h1200v42H0z"/>
+    <path stroke="#35d6d2" stroke-width="1.8" opacity=".85" d="M985 78L185 140M985 78L265 140M985 78L345 140M985 78L425 140M985 78L505 140M985 78L585 140M985 78L665 140M985 78L745 140M985 78L825 140M985 78L905 140M985 78L985 140M985 78L1065 140M985 78L1145 140M985 78L1225 140M985 78L1305 140M985 78L1385 140M985 78L1465 140M985 78L1545 140M985 78L1625 140M985 78L1705 140M985 78L1785 140M0 96h1200M0 104h1200M0 115h1200M0 129h1200"/>
+  </g>
+  <path stroke="#78f8dc" stroke-width="2.5" d="M600 90h600"/>
+  <path fill="none" stroke="#fff3db" stroke-width="3" d="M912 12h-20v18m166-18h20v18M912 120h-20v-18m166 18h20v-18"/>
+  <path fill="url(#ink)" d="M0 0h1200v132H0z"/>
+
+  <!-- Chapter mark and title -->
+  <g transform="translate(34 30)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="3" y="8" width="66" height="56" rx="9" stroke="#50e4ca"/>
+    <path stroke="#50e4ca" d="M3 23h66"/>
+    <path stroke="#ff8062" d="M25 34l-9 9 9 9M47 34l9 9-9 9M40 32l-8 22"/>
+  </g>
+  <text x="135" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-.8" fill="#fff3db">Apps &amp; creative code</text>
+</svg>

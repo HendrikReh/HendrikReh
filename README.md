@@ -7,17 +7,19 @@
 </p>
 
 <p align="center">
-  <a href="#user-content-backgammon-on-apple-silicon">Backgammon</a> ·
-  <a href="#user-content-cybersecurity">Security</a> ·
-  <a href="#user-content-notes-and-photos">Notes &amp; photos</a> ·
-  <a href="#user-content-family-tv">Family TV</a>
+  <a href="#user-content-backgammon-ai">Backgammon</a> ·
+  <a href="#user-content-verifiable-ai">Verifiable AI</a> ·
+  <a href="#user-content-security-and-reverse-engineering">Security</a> ·
+  <a href="#user-content-apps-and-creative-code">Apps &amp; creative code</a>
 </p>
 
 <!-- Leave room for the sticky profile tabs above each linked heading. -->
 <h2>
-  <a name="backgammon-on-apple-silicon"></a><br><br>
-  <img src="assets/backgammon.svg" width="100%" align="top" alt="Backgammon on Apple Silicon">
+  <a name="backgammon-ai"></a><br><br>
+  <img src="assets/backgammon.svg" width="100%" align="top" alt="Backgammon AI">
 </h2>
+
+<p>Neural engines, self-play training and a study app.</p>
 
 <table>
   <tbody>
@@ -45,17 +47,6 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://hendrikreh.github.io/NeonJudge/"><img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonJudge</strong></a>
-      </th>
-    </tr>
-    <tr>
-      <td>
-        Test how local Apple Silicon (oMLX) and cloud LLMs explain checker plays or choose moves blind across versioned prompts and board representations — or import production traces directly from NeonDojo. Catch illegal moves, pip-math errors and wrong hit or entry counts automatically, grade blinded Pass/Fail traces on an interactive board and calibrate binary LLM-as-Judges into Pass-All reports.<br>
-        <a href="https://github.com/HendrikReh/NeonJudge/releases/tag/v0.4.1">Release v0.4.1</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/">End-to-end walkthrough</a> · <a href="https://hendrikreh.github.io/NeonJudge/ml-engineer-guide/">ML engineer guide</a>
-      </td>
-    </tr>
-    <tr>
-      <th align="left" width="1000">
         <a href="https://hendrikreh.github.io/puretd/"><img src="https://raw.githubusercontent.com/HendrikReh/puretd/main/docs/assets/puretd-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>PureTD</strong></a>
       </th>
     </tr>
@@ -65,24 +56,49 @@
         <a href="https://github.com/HendrikReh/puretd/releases/tag/v0.1.7">Download v0.1.7</a> · <a href="https://github.com/HendrikReh/puretd">Source</a> · <a href="https://hendrikreh.github.io/puretd/getting-started/">First training run</a> · <a href="https://github.com/HendrikReh/puretd#current-models-and-results">Models and results</a>
       </td>
     </tr>
+  </tbody>
+</table>
+
+<h2>
+  <a name="verifiable-ai"></a><br><br>
+  <img src="assets/verifiable-ai.svg" width="100%" align="top" alt="Verifiable AI">
+</h2>
+
+<p>Knowledge with traceable sources, and LLM answers tested against the facts.</p>
+
+<table>
+  <tbody>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/neondojo-intro"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonDojo Intro</strong></a>
+        <a href="https://hendrikreh.github.io/BundleWalker/"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>BundleWalker</strong></a>
       </th>
     </tr>
     <tr>
       <td>
-        Watch six neon scenes in 40 seconds, from a torii gate at sunrise to an opening 3–1 over a backgammon board. This demoscene intro for Apple Silicon Macs fits in 64 KiB: a single ARM64 assembly file draws every frame and synthesizes the soundtrack.<br>
-        <a href="https://github.com/HendrikReh/neondojo-intro/releases/tag/v1.0.0">Download v1.0.0</a> · <a href="https://github.com/HendrikReh/neondojo-intro/releases/download/v1.0.0/NeonDojo-Retina.mp4">Watch the MP4</a> · <a href="https://github.com/HendrikReh/neondojo-intro">Source</a> · <a href="https://github.com/HendrikReh/neondojo-intro#screenshots">Screenshots</a>
+        Turn notes into a local Markdown wiki. Review proposed edits, explore <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> bundles offline, follow citations to the original text, and restrict MCP access to pages with current, human-verified evidence. The web cockpit shows on every page whether a person has checked it.<br>
+        <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.10.0">Public beta v0.10.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access">Trusted agent access</a>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://hendrikreh.github.io/NeonJudge/"><img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonJudge</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        Test how local Apple Silicon (oMLX) and cloud LLMs explain checker plays or choose moves blind across versioned prompts and board representations — or import production traces directly from <a href="https://hendrikreh.github.io/neondojo/">NeonDojo</a>. Catch illegal moves, pip-math errors and wrong hit or entry counts automatically, grade blinded Pass/Fail traces on an interactive board and calibrate binary LLM-as-Judges into Pass-All reports.<br>
+        <a href="https://github.com/HendrikReh/NeonJudge/releases/tag/v0.4.1">Release v0.4.1</a> · <a href="https://github.com/HendrikReh/NeonJudge">Source</a> · <a href="https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/">End-to-end walkthrough</a> · <a href="https://hendrikreh.github.io/NeonJudge/ml-engineer-guide/">ML engineer guide</a>
       </td>
     </tr>
   </tbody>
 </table>
 
 <h2>
-  <a name="cybersecurity"></a><br><br>
-  <img src="assets/cybersecurity.svg" width="100%" align="top" alt="Cybersecurity">
+  <a name="security-and-reverse-engineering"></a><br><br>
+  <img src="assets/security-and-reverse-engineering.svg" width="100%" align="top" alt="Security &amp; reverse engineering">
 </h2>
+
+<p>Packet forensics and binary analysis on Apple Silicon.</p>
 
 <table>
   <tbody>
@@ -112,23 +128,14 @@
 </table>
 
 <h2>
-  <a name="notes-and-photos"></a><br><br>
-  <img src="assets/notes-and-photos.svg" width="100%" align="top" alt="Notes and photos">
+  <a name="apps-and-creative-code"></a><br><br>
+  <img src="assets/apps-and-creative-code.svg" width="100%" align="top" alt="Apps &amp; creative code">
 </h2>
+
+<p>RAW photo editing, Apple TV and a 64 KiB demo.</p>
 
 <table>
   <tbody>
-    <tr>
-      <th align="left" width="1000">
-        <a href="https://hendrikreh.github.io/BundleWalker/"><img src="https://raw.githubusercontent.com/HendrikReh/BundleWalker/master/docs/assets/logo/bundlewalker-app-icon.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>BundleWalker</strong></a>
-      </th>
-    </tr>
-    <tr>
-      <td>
-        Turn notes into a local Markdown wiki. Review proposed edits, explore <a href="https://github.com/open-knowledge-format/open-knowledge-format">Open Knowledge Format</a> bundles offline, follow citations to the original text, and restrict MCP access to pages with current, human-verified evidence. The web cockpit shows on every page whether a person has checked it.<br>
-        <a href="https://github.com/HendrikReh/BundleWalker/releases/tag/v0.10.0">Public beta v0.10.0</a> · <a href="https://github.com/HendrikReh/BundleWalker">Source</a> · <a href="https://github.com/HendrikReh/BundleWalker/blob/master/docs/user-guide.md#explore-an-okf-bundle">Explore a bundle</a> · <a href="https://github.com/HendrikReh/BundleWalker#trusted-agent-access">Trusted agent access</a>
-      </td>
-    </tr>
     <tr>
       <th align="left" width="1000">
         <a href="https://hendrikreh.github.io/Folio/"><img src="https://raw.githubusercontent.com/HendrikReh/Folio/main/Branding/AppIcon.svg#svgView(viewBox(100,100,824,824))" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Folio</strong></a>
@@ -140,16 +147,6 @@
         <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.10.1">Download Mac app v0.10.1</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">Sky selection in the development build</a>
       </td>
     </tr>
-  </tbody>
-</table>
-
-<h2>
-  <a name="family-tv"></a><br><br>
-  <img src="assets/family-tv.svg" width="100%" align="top" alt="Family TV">
-</h2>
-
-<table>
-  <tbody>
     <tr>
       <th align="left" width="1000">
         <a href="https://hendrikreh.github.io/lauschbande/"><img src="assets/lauschbande-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Lauschbande</strong></a>
@@ -159,6 +156,17 @@
       <td>
         Listen to the German children's station MausRadio on Apple TV while a witch, a fairy and a unicorn dance to the live audio. See what is on next, or press pause and everyone falls asleep. An unofficial project, not affiliated with the broadcaster WDR.<br>
         <a href="https://github.com/HendrikReh/lauschbande">Source</a> · <a href="https://github.com/HendrikReh/lauschbande/blob/main/docs/screenshots/start.png">Screenshot</a> · <a href="https://github.com/HendrikReh/lauschbande#zu-testflight-hochladen">Install through TestFlight (German)</a>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/neondojo-intro"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonDojo Intro</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        Watch six neon scenes in 40 seconds, from a torii gate at sunrise to an opening 3–1 over a backgammon board. This demoscene intro for Apple Silicon Macs fits in 64 KiB: a single ARM64 assembly file draws every frame and synthesizes the soundtrack.<br>
+        <a href="https://github.com/HendrikReh/neondojo-intro/releases/tag/v1.0.0">Download v1.0.0</a> · <a href="https://github.com/HendrikReh/neondojo-intro/releases/download/v1.0.0/NeonDojo-Retina.mp4">Watch the MP4</a> · <a href="https://github.com/HendrikReh/neondojo-intro">Source</a> · <a href="https://github.com/HendrikReh/neondojo-intro#screenshots">Screenshots</a>
       </td>
     </tr>
   </tbody>

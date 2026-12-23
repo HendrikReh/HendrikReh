@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title">
-  <title id="title">Backgammon on Apple Silicon</title>
+  <title id="title">Backgammon AI</title>
   <style>
     @media (max-width: 540px) {
       text { font-size: 57px; transform: translateY(4px) }
@@ -74,5 +74,5 @@
       <circle cx="52" cy="47" r="4.5" fill="#50e4ca"/>
     </g>
   </g>
-  <text x="135" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-.8" fill="#fff3db">Backgammon on Apple Silicon</text>
+  <text x="135" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-.8" fill="#fff3db">Backgammon AI</text>
 </svg>

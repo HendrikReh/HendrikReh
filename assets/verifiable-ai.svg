@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title">
+  <title id="title">Verifiable AI</title>
+  <style>
+    @media (max-width: 540px) {
+      text { font-size: 57px; transform: translateY(4px) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1530"/>
+      <stop offset=".45" stop-color="#1d3a5f"/>
+      <stop offset=".78" stop-color="#2f8f92"/>
+      <stop offset="1" stop-color="#ffb488"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#48dbcf" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#48dbcf" stop-opacity="0"/>
+    </radialGradient>
+    <g id="page">
+      <path fill="#0c2937" stroke="#fff3db" stroke-width="2.5" stroke-linejoin="round" d="M-12-15H5l7 7v23h-24z"/>
+      <path fill="none" stroke="#ff8f70" stroke-width="2.5" d="M-6-4H6M-6 2H6M-6 8H2"/>
+    </g>
+    <path id="pine" d="M0 0l-2 12 1-1-4 9 2-1-4 9 4-2-6 10 5-2-7 11 8-3-1 6h7v-6l8 3-7-11 5 2-6-10 4 2-4-9 2 1-4-9 1 1z"/>
+    <linearGradient id="ink">
+      <stop offset="0" stop-color="#091725"/>
+      <stop offset=".45" stop-color="#0b1c2b"/>
+      <stop offset=".59" stop-color="#0b1c2b" stop-opacity=".94"/>
+      <stop offset=".8" stop-color="#0b1c2b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1200v132H0z"/>
+  <path fill="#fff3db" d="M712 24h2v2h-2zM742 66h2v2h-2zM806 52h2v2h-2zM894 38h2v2h-2zM1034 16h3v3h-3zM1130 14h2v2h-2zM1184 24h2v2h-2zM1030 102h2v2h-2zM912 96h2v2h-2z"/>
+  <ellipse cx="985" cy="58" rx="150" ry="92" fill="url(#glow)"/>
+  <!-- Ridge below the graph -->
+  <path fill="#1c5063" d="M600 112l90-22 60 14 70-20 66 22 60-12 74 14 60-18 50 10 70-16v48H600z"/>
+  <g fill="#071624">
+    <path d="M600 124l110-10 90 6 110-4 100 6 90-10 100-6v26H600z"/>
+    <use href="#pine" transform="translate(742 88) scale(.8)"/>
+    <use href="#pine" transform="translate(760 96) scale(.6)"/>
+    <use href="#pine" transform="translate(1134 78) scale(.95)"/>
+    <use href="#pine" transform="translate(1188 66) scale(1.2)"/>
+  </g>
+  <!-- Claim traced back to its sources -->
+  <path fill="none" stroke="#52efcf" stroke-width="2.5" d="M772 40L868 72M868 72L985 58M842 18L985 58M842 18L772 40M985 58L1098 30M985 58L1078 88M1098 30L1168 58M1078 88L1168 58M842 18L930 16M930 16L985 58"/>
+  <g fill="#0c2937" stroke="#52efcf" stroke-width="3">
+    <circle cx="772" cy="40" r="6"/><circle cx="930" cy="16" r="6"/><circle cx="1168" cy="58" r="6"/>
+  </g>
+  <use href="#page" transform="translate(842 22) scale(.9)"/>
+  <use href="#page" transform="translate(868 74) scale(.9)"/>
+  <use href="#page" transform="translate(1098 32) scale(.9)"/>
+  <use href="#page" transform="translate(1078 88) scale(.9)"/>
+  <circle cx="985" cy="58" r="31" fill="#0c2937" stroke="#b9fff0" stroke-width="4"/>
+  <path fill="none" stroke="#ffcf84" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M970 59l11 11 20-23"/>
+  <path fill="url(#ink)" d="M0 0h1200v132H0z"/>
+
+  <!-- Chapter mark and title -->
+  <g transform="translate(34 30)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path stroke="#50e4ca" d="M54 34V20L40 6H12v60h20M40 6v14h14"/>
+    <path stroke="#ff8062" d="M22 32h18M22 44h10M38 56l9 9 18-21"/>
+  </g>
+  <text x="135" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-.8" fill="#fff3db">Verifiable AI</text>
+</svg>

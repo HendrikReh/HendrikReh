@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title">
-  <title id="title">Cybersecurity</title>
+  <title id="title">Security &amp; reverse engineering</title>
   <style>
     @media (max-width: 540px) {
       text { font-size: 57px; transform: translateY(4px) }
@@ -69,5 +69,5 @@
       <path d="M36 40v3"/>
     </g>
   </g>
-  <text x="135" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-.8" fill="#fff3db">Cybersecurity</text>
+  <text x="135" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-.8" fill="#fff3db">Security &amp; reverse engineering</text>
 </svg>
