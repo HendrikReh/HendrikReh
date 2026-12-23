@@ -31,7 +31,7 @@
     <tr>
       <td>
         A backgammon study app for Apple Silicon M2+ Macs. Play a match against NeonGammon or PureTD, revisit a tough checker play or cube decision, then practice it as a flashcard. Try two moves side by side and give your opponent the same roll on both boards.<br>
-        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v3.1.0">Download v3.1.0 (M2+)</a> · <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">v2.12.0 (M1)</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
+        <a href="https://github.com/HendrikReh/neondojo/releases/tag/v3.1.1">Download v3.1.1 (M2+)</a> · <a href="https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0">v2.12.0 (M1)</a> · <a href="https://github.com/HendrikReh/neondojo">Source</a> · <a href="https://github.com/HendrikReh/neondojo#analyze-your-first-match">Try the opening 3–1</a> · <a href="https://github.com/HendrikReh/neondojo/blob/main/knowledge/index.md">Engine decisions and match ratings</a>
       </td>
     </tr>
     <tr>
@@ -53,7 +53,7 @@
     <tr>
       <td>
         A backgammon AI that learns by playing against itself, without human game records. Its networks learn when to double, take or pass from the outcomes of money games. This fork of <a href="https://github.com/alexstrehl/puretd">Alexander Strehl’s PureTD</a> adds a Rust analysis engine, native C and MLX training tools, and a local dashboard for Apple Silicon Macs.<br>
-        <a href="https://github.com/HendrikReh/puretd/releases/tag/v0.1.7">Download v0.1.7</a> · <a href="https://github.com/HendrikReh/puretd">Source</a> · <a href="https://hendrikreh.github.io/puretd/getting-started/">First training run</a> · <a href="https://github.com/HendrikReh/puretd#current-models-and-results">Models and results</a>
+        <a href="https://github.com/HendrikReh/puretd/releases/tag/v0.1.8">Download v0.1.8</a> · <a href="https://github.com/HendrikReh/puretd">Source</a> · <a href="https://hendrikreh.github.io/puretd/getting-started/">First training run</a> · <a href="https://github.com/HendrikReh/puretd#current-models-and-results">Models and results</a>
       </td>
     </tr>
   </tbody>
@@ -110,7 +110,7 @@
     <tr>
       <td>
         A packet analyzer for Apple Silicon Macs. Inspect pcap and pcapng captures, trace a connection to an observed process and share evidence another analyst can verify. The SwiftUI viewer, Rust CLI and local MCP server use the same packet decoder.<br>
-        <a href="https://github.com/HendrikReh/fireshark/releases/tag/v1.0.0">Download v1.0.0 (macOS 26+)</a> · <a href="https://github.com/HendrikReh/fireshark/releases/tag/v1.0.0-rc.1">v1.0.0-rc.1 (macOS 14–15)</a> · <a href="https://github.com/HendrikReh/fireshark">Source</a> · <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP setup</a>
+        <a href="https://github.com/HendrikReh/fireshark/releases/tag/v1.0.2">Download v1.0.2 (macOS 26+)</a> · <a href="https://github.com/HendrikReh/fireshark/releases/tag/v1.0.0-rc.1">v1.0.0-rc.1 (macOS 14–15)</a> · <a href="https://github.com/HendrikReh/fireshark">Source</a> · <a href="https://github.com/HendrikReh/fireshark#mcp-server">MCP setup</a>
       </td>
     </tr>
     <tr>
@@ -166,7 +166,7 @@
     <tr>
       <td>
         An Apple TV app for the livestream of the German children’s station MausRadio. A unicorn, a fairy and a witch dance to the live audio in eight scenes that follow the seasons and holidays. See what is on next, or press pause and everyone falls asleep. An unofficial project, not affiliated with the broadcaster WDR.<br>
-        <a href="https://github.com/HendrikReh/lauschbande">Source</a> · <a href="https://github.com/HendrikReh/lauschbande/blob/main/docs/screenshots/start.png">Screenshot</a> · <a href="https://github.com/HendrikReh/lauschbande#zu-testflight-hochladen">Install through TestFlight (German)</a>
+        <a href="https://github.com/HendrikReh/lauschbande/releases/tag/v1.0.2">Release v1.0.2 (German)</a> · <a href="https://github.com/HendrikReh/lauschbande">Source</a> · <a href="https://github.com/HendrikReh/lauschbande/blob/main/docs/screenshots/start.png">Screenshot</a> · <a href="https://github.com/HendrikReh/lauschbande#zu-testflight-hochladen">Build your own copy for TestFlight (German)</a>
       </td>
     </tr>
     <tr>
