@@ -135,6 +135,17 @@
         <a href="https://hendrikreh.github.io/llm-guard/#scanner">Try the scanner</a> · <a href="https://github.com/HendrikReh/llm-guard/releases/tag/v0.10.0">Download v0.10.0</a> · <a href="https://github.com/HendrikReh/llm-guard">Source</a> · <a href="https://hendrikreh.github.io/llm-guard/#install">Install with Homebrew</a> · <a href="https://github.com/HendrikReh/llm-guard/blob/main/docs/RULE_AUTHORING.md">Write your own rules</a>
       </td>
     </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://hendrikreh.github.io/skillscanner/"><img src="https://raw.githubusercontent.com/HendrikReh/skillscanner/master/branding/skillscanner-app-icon.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Skillscanner</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        A local security scanner for AI agent skills and plugins, in development. It is designed to show what an item can do before you trust it, whether it is already installed on your Mac or still in a git repository. An interface preview in Rust and gpui is ready to try. The scanner itself is not built yet.<br>
+        <a href="https://hendrikreh.github.io/skillscanner/#preview">Try the preview</a> · <a href="https://hendrikreh.github.io/skillscanner/guide.html">User guide</a> · <a href="https://github.com/HendrikReh/skillscanner">Source</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/agent-behaviour.md">What agents run by themselves</a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
