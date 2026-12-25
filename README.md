@@ -98,7 +98,7 @@
   <img src="assets/security-and-reverse-engineering.svg" width="100%" align="top" alt="Security &amp; reverse engineering">
 </h2>
 
-<p>Packet forensics, binary analysis and local prompt injection detection.</p>
+<p>Packet forensics, binary analysis and local scanners for prompt injection and AI agent skills.</p>
 
 <table>
   <tbody>
@@ -142,8 +142,8 @@
     </tr>
     <tr>
       <td>
-        A local security scanner for AI agent skills and plugins, in development. It is designed to show what an item can do before you trust it, whether it is already installed on your Mac or still in a git repository. An interface preview in Rust and gpui is ready to try. The scanner itself is not built yet.<br>
-        <a href="https://hendrikreh.github.io/skillscanner/#preview">Try the preview</a> · <a href="https://hendrikreh.github.io/skillscanner/guide.html">User guide</a> · <a href="https://github.com/HendrikReh/skillscanner">Source</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/agent-behaviour.md">What agents run by themselves</a>
+        A local security scanner for AI agent skills and plugins. Check what your agents have installed on your Mac, or a git repository before you install from it, and see what each item can do without running it. Install exactly the files that were checked, quarantine an item and undo either change. The Rust command-line tool and desktop app use the same engine. This is an early version, and new tricks can get past its rules.<br>
+        <a href="https://hendrikreh.github.io/skillscanner/#start">Scan your Mac (build from source)</a> · <a href="https://hendrikreh.github.io/skillscanner/guide.html">User guide</a> · <a href="https://github.com/HendrikReh/skillscanner">Source</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/agent-behaviour.md">What agents run by themselves</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/detection.md">What it detects and misses</a>
       </td>
     </tr>
   </tbody>
@@ -165,8 +165,8 @@
     </tr>
     <tr>
       <td>
-        A native RAW photo manager and editor for Apple Silicon Macs. Find a frame in a large library, develop it in color or black and white, and use masks to adjust just the sky, highlights, midtones or shadows. Your originals stay in their folders, and smart previews let you keep working when a drive is disconnected.<br>
-        <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.11.0">Download Mac app v0.11.0</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">What’s new</a>
+        A native RAW photo manager and editor for Apple Silicon Macs. Find a frame in a large library, develop it in color or black and white, and use masks to adjust just the sky, highlights, midtones or shadows. Send a photo to DxO PureRAW or Affinity, and Folio stacks the result with the original. Your originals stay in their folders, and smart previews let you keep working when a drive is disconnected.<br>
+        <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.12.0">Download Mac app v0.12.0</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">What’s new</a>
       </td>
     </tr>
     <tr>
