@@ -154,7 +154,7 @@
   <img src="assets/apps-and-creative-code.svg" width="100%" align="top" alt="Apps &amp; creative code">
 </h2>
 
-<p>RAW photo editing, Apple TV and a 64 KiB demo.</p>
+<p>RAW photo editing, Apple TV, a tower defense game and a 64 KiB demo.</p>
 
 <table>
   <tbody>
@@ -178,6 +178,17 @@
       <td>
         An Apple TV app for the livestream of the German children’s station MausRadio. A unicorn, a fairy and a witch dance to the live audio in eight scenes that follow the seasons and holidays. See what is on next, or press pause and everyone falls asleep. An unofficial project, not affiliated with the broadcaster WDR.<br>
         <a href="https://github.com/HendrikReh/lauschbande/releases/tag/v1.0.2">Release v1.0.2 (German)</a> · <a href="https://github.com/HendrikReh/lauschbande">Source</a> · <a href="https://github.com/HendrikReh/lauschbande/blob/main/docs/screenshots/start.png">Screenshot</a> · <a href="https://github.com/HendrikReh/lauschbande#zu-testflight-hochladen">Build your own copy for TestFlight (German)</a>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://hendrikreh.github.io/Skarnfall/"><img src="https://raw.githubusercontent.com/HendrikReh/Skarnfall/main/pages/assets/logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Skarnfall</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        A 3D tower defense game for Apple Silicon Macs, written in Rust with Bevy. Giant crystal-backed bugs march on your lighthouse, and you hold them off with seven towers, a strike from orbit and whatever budget was left over. Three maps with 41 waves, then endless ones. Every model comes from a Blender script, and every sound is synthesized.<br>
+        <a href="https://hendrikreh.github.io/Skarnfall/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Skarnfall">Source</a> · <a href="https://hendrikreh.github.io/Skarnfall/guide.html">Player’s guide</a> · <a href="https://github.com/HendrikReh/Skarnfall/blob/main/docs/screenshots/undercroft.png">Screenshot</a>
       </td>
     </tr>
     <tr>
