@@ -142,8 +142,8 @@
     </tr>
     <tr>
       <td>
-        A local security scanner for AI agent skills and plugins. Check what your agents have installed on your Mac, or a git repository before you install from it, and see what each item can do without running it. Install exactly the files that were checked, quarantine an item and undo either change. The Rust command-line tool and desktop app use the same engine. This is an early version, and new tricks can get past its rules.<br>
-        <a href="https://hendrikreh.github.io/skillscanner/#start">Scan your Mac</a> · <a href="https://hendrikreh.github.io/skillscanner/guide.html">User guide</a> · <a href="https://github.com/HendrikReh/skillscanner">Source</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/agent-behaviour.md">What agents run by themselves</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/detection.md">What it detects and misses</a>
+        A local scanner for AI agent skills and plugins. Check an installed skill or a Git repository without running its code. To see what it actually does, try it in a disposable Linux VM on your Apple Silicon Mac. Review editor permissions and MCP servers, quarantine an item or undo a change. The Rust CLI and notarized Mac app share the same engine. New threats can still slip past its rules.<br>
+        <a href="https://github.com/HendrikReh/skillscanner/releases/tag/v0.2.0">Download v0.2.0 (Apple Silicon)</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/v0.2.0/docs/releases.md#download-and-verify">Verify the download</a> · <a href="https://hendrikreh.github.io/skillscanner/#start">Scan your Mac</a> · <a href="https://hendrikreh.github.io/skillscanner/guide.html">User guide</a> · <a href="https://github.com/HendrikReh/skillscanner">Source</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/agent-behaviour.md">What agents run by themselves</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/detection.md">What it detects and misses</a>
       </td>
     </tr>
   </tbody>
