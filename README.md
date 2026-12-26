@@ -193,13 +193,13 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/RubicCube"><img src="assets/rubiccube-logo.png" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>RubicCube</strong></a>
+        <a href="https://hendrikreh.github.io/RubicCube/"><img src="assets/rubiccube-logo.png" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>RubicCube</strong></a>
       </th>
     </tr>
     <tr>
       <td>
         A 3D Rubik’s Cube for Apple Silicon Macs, written in Rust with Bevy. Mix it at random or start from one of 12 patterns, then race the clock. Or let the computer solve it, in about 19 turns or layer by layer with every step explained. A ten-chapter tutorial teaches you to do it yourself, and a coach notices wrong turns. The models come from a Blender script, and every sound is synthesized.<br>
-        <a href="https://github.com/HendrikReh/RubicCube#run-it">Build it yourself</a> · <a href="https://github.com/HendrikReh/RubicCube">Source</a> · <a href="https://github.com/HendrikReh/RubicCube#what-it-does">What it does</a> · <a href="https://github.com/HendrikReh/RubicCube#controls">Controls</a>
+        <a href="https://hendrikreh.github.io/RubicCube/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/RubicCube">Source</a> · <a href="https://hendrikreh.github.io/RubicCube/guide.html">Guide with pictures</a> · <a href="https://hendrikreh.github.io/RubicCube/assets/window.webp">Screenshot</a>
       </td>
     </tr>
     <tr>
