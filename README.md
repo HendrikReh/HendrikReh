@@ -244,8 +244,8 @@
     </tr>
     <tr>
       <td>
-        A space trading and combat game for Apple Silicon Macs, written in Rust with Bevy. Start with a small ship and 600 credits and make a living among 240 star systems. Haul cargo, hunt bounties, guard convoys, or smuggle and hope that no patrol comes aboard. Rob a hauler, and there is a price on your own head. Some of the ships out there answer no hail. Ten flying lessons teach you to steer, shoot and dock. Every model comes from a Blender script, and every sound is synthesized.<br>
-        <a href="https://hendrikreh.github.io/Apex/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Apex">Source</a> · <a href="https://hendrikreh.github.io/Apex/help.html">Controls and help</a> · <a href="https://github.com/HendrikReh/Apex/blob/main/CHANGELOG.md">What’s new</a> · <a href="https://hendrikreh.github.io/Apex/assets/boarding.webp">Screenshot</a>
+        A space trading and combat game for Apple Silicon Macs, written in Rust with Bevy. Start with a small ship and 600 credits and make a living among 240 star systems. Haul cargo, hunt bounties, guard convoys, or smuggle and hope that no patrol comes aboard. Rob a hauler, and there is a price on your own head. Wrecks drift where nobody keeps order, some with cargo left, and the shape of a crate tells you what is inside. Some of the ships out there answer no hail. Ten flying lessons teach you to steer, shoot and dock. The graphics chip works out nine kinds of planets, their moons and their rings while you fly. Every model comes from a Blender script, and every sound is synthesized.<br>
+        <a href="https://hendrikreh.github.io/Apex/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Apex">Source</a> · <a href="https://hendrikreh.github.io/Apex/help.html">Controls and help</a> · <a href="https://github.com/HendrikReh/Apex/blob/main/CHANGELOG.md">What’s new</a> · <a href="https://hendrikreh.github.io/Apex/#worlds">Planets and moons</a> · <a href="https://hendrikreh.github.io/Apex/assets/boarding.webp">Screenshot</a>
       </td>
     </tr>
   </tbody>
