@@ -200,7 +200,7 @@
   <img src="assets/games.svg" width="100%" align="top" alt="Games">
 </h2>
 
-<p>A football club, a Rubik’s Cube, a break-in, a lighthouse under siege and a small ship in deep space.</p>
+<p>A football club, a Rubik’s Cube, a break-in, a lighthouse under siege, a small ship in deep space and a seed on its way to the heart of the world.</p>
 
 <table>
   <tbody>
@@ -257,6 +257,17 @@
       <td>
         A space trading and combat game for Apple Silicon Macs, written in Rust with Bevy. Start with a small ship and 600 credits and make a living among 240 star systems. Haul cargo, hunt bounties, guard convoys, or smuggle and hope that no patrol comes aboard. Rob a hauler, and there is a price on your own head. Wrecks drift where nobody keeps order, some with cargo left, and the shape of a crate tells you what is inside. Some of the ships out there answer no hail. Ten flying lessons teach you to steer, shoot and dock. The graphics chip works out nine kinds of planets, their moons and their rings while you fly. Every model comes from a Blender script, and every sound is synthesized.<br>
         <a href="https://hendrikreh.github.io/Apex/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Apex">Source</a> · <a href="https://hendrikreh.github.io/Apex/help.html">Controls and help</a> · <a href="https://github.com/HendrikReh/Apex/blob/main/CHANGELOG.md">What’s new</a> · <a href="https://hendrikreh.github.io/Apex/#worlds">Planets and moons</a> · <a href="https://hendrikreh.github.io/Apex/assets/boarding.webp">Screenshot</a> · <a href="https://github.com/HendrikReh/Apex/issues">Report a bug</a>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" width="1000">
+        <img src="assets/diastole-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Diastole</strong>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        A vertical shooter for Apple Silicon Macs, written in Rust with Bevy. You are a winged seed, and something is choking the heart of the world. Six regions lie in between, from the jungle over a desert full of dinosaur bones to a field of lava, with a guardian and a boss in each. Hold your breath, and everything slows down except you. Nectar buys rockets, a laser, drones, bombs and a shield that grows back, and you can see each of them on the ship. The ten best flights go into the high scores. Play it with a keyboard, a mouse or a PS5 controller, as fast as you dare, because speed multiplies your points. A calm voice tells you what is coming. Every model comes from a Blender script, and every sound is synthesized.<br>
+        <em>Not released yet.</em>
       </td>
     </tr>
   </tbody>
