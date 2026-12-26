@@ -200,10 +200,21 @@
   <img src="assets/games.svg" width="100%" align="top" alt="Games">
 </h2>
 
-<p>A Rubik’s Cube, a break-in, a lighthouse under siege and a small ship in deep space.</p>
+<p>A football club, a Rubik’s Cube, a break-in, a lighthouse under siege and a small ship in deep space.</p>
 
 <table>
   <tbody>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/platzelf"><img src="assets/platzelf-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Platzelf</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        An offline football management game for Apple Silicon Macs, written in Rust with Bevy. Take charge of a small German amateur club or pick a top-flight side and chase a Champions League place. Switch from 4-4-2 to 4-3-3 at half-time and compare the heatmaps. Did your wingers get further forward? Did you create better chances? Use the match report to plan training and decide who needs a rest. The stadium comes from Blender, and the game is in German.<br>
+        <a href="https://github.com/HendrikReh/platzelf#build-and-verification">Build it yourself</a> · <a href="https://github.com/HendrikReh/platzelf">Source</a> · <a href="https://github.com/HendrikReh/HendrikReh/blob/main/assets/platzelf-heatmap.png">See the half-time switch</a> · <a href="https://github.com/HendrikReh/platzelf/blob/main/docs/calibration.md">How the model works</a>
+      </td>
+    </tr>
     <tr>
       <th align="left" width="1000">
         <a href="https://hendrikreh.github.io/RubicCube/"><img src="assets/rubiccube-logo.png" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>RubicCube</strong></a>
