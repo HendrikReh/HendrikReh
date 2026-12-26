@@ -222,7 +222,7 @@
     </tr>
     <tr>
       <td>
-        A cyberpunk hacking game for the Mac, written in Swift with RealityKit. Put your own programs together, slip into a clinic’s network and copy one record before the trace reaches 100. The clinic learns your tricks, and it talks to you. Die in there, and the next copy of you wakes up a day later, one memory short. The first prototype has one break-in and a tutorial. The models come from Blender, and every sound effect is synthesized.<br>
+        A cyberpunk hacking game for the Mac, written in Swift with RealityKit. Put your own programs together, slip into a clinic’s network and copy one record before the trace reaches 100. The clinic learns your tricks, and it talks to you. Die in there, and the next copy of you wakes up a day later, one memory short. Three smaller jobs pay for better hardware, and a missing crate leads into a network nobody has a map of. It is still a prototype, with a tutorial and three difficulty levels. The models come from Blender, and every sound effect is synthesized.<br>
         <a href="https://hendrikreh.github.io/HackerZ/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/HackerZ">Source</a> · <a href="https://hendrikreh.github.io/HackerZ/guide.html">Player’s guide</a> · <a href="https://hendrikreh.github.io/HackerZ/assets/vault-run.webp">Screenshot</a>
       </td>
     </tr>
