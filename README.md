@@ -261,13 +261,13 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <img src="assets/diastole-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Diastole</strong>
+        <a href="https://hendrikreh.github.io/Diastole/"><img src="assets/diastole-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Diastole</strong></a>
       </th>
     </tr>
     <tr>
       <td>
         A vertical shooter for Apple Silicon Macs, written in Rust with Bevy. You are a winged seed, and something is choking the heart of the world. Six regions lie in between, from the jungle over a desert full of dinosaur bones to a field of lava, with a guardian and a boss in each. Hold your breath, and everything slows down except you. Nectar buys rockets, a laser, drones, bombs and a shield that grows back, and you can see each of them on the ship. The ten best flights go into the high scores. Play it with a keyboard, a mouse or a PS5 controller, as fast as you dare, because speed multiplies your points. A calm voice tells you what is coming. Every model comes from a Blender script, and every sound is synthesized.<br>
-        <em>Not released yet.</em>
+        <a href="https://github.com/HendrikReh/Diastole/releases/latest">Mac release</a> · <a href="https://hendrikreh.github.io/Diastole/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Diastole">Source</a> · <a href="https://hendrikreh.github.io/Diastole/help.html">Controls and help</a> · <a href="https://github.com/HendrikReh/Diastole/blob/main/CHANGELOG.md">What’s new</a> · <a href="https://hendrikreh.github.io/Diastole/#regions">The six regions</a> · <a href="https://hendrikreh.github.io/Diastole/#sound">Hear the announcer</a> · <a href="https://hendrikreh.github.io/Diastole/assets/desert.webp">Screenshot</a> · <a href="https://github.com/HendrikReh/Diastole/issues">Report a bug</a>
       </td>
     </tr>
   </tbody>
