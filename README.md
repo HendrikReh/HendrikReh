@@ -200,7 +200,7 @@
   <img src="assets/games.svg" width="100%" align="top" alt="Games">
 </h2>
 
-<p>A Rubik’s Cube, a break-in and a lighthouse under siege.</p>
+<p>A Rubik’s Cube, a break-in, a lighthouse under siege and a small ship in deep space.</p>
 
 <table>
   <tbody>
@@ -235,6 +235,17 @@
       <td>
         A 3D tower defense game for Apple Silicon Macs, written in Rust with Bevy. Giant crystal-backed bugs march on your lighthouse, and you hold them off with nine towers, a strike from orbit and whatever budget was left over. Three maps with 41 waves, then endless ones. Every model comes from a Blender script, and every sound is synthesized.<br>
         <a href="https://hendrikreh.github.io/Skarnfall/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Skarnfall">Source</a> · <a href="https://hendrikreh.github.io/Skarnfall/guide.html">Player’s guide</a> · <a href="https://github.com/HendrikReh/Skarnfall/blob/main/docs/screenshots/undercroft.png">Screenshot</a>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://hendrikreh.github.io/Apex/"><img src="assets/apex-logo.png" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Apex</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        A space trading and combat game for Apple Silicon Macs, written in Rust with Bevy. Start with a small ship and 600 credits, buy low, fight off raiders and jump between 240 systems until your name climbs from Unlisted to Apex. Ten flying lessons teach you to steer, shoot and dock. Every model comes from a Blender script, and every sound is synthesized.<br>
+        <a href="https://hendrikreh.github.io/Apex/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Apex">Source</a> · <a href="https://hendrikreh.github.io/Apex/help.html">Controls and help</a> · <a href="https://hendrikreh.github.io/Apex/assets/fight.webp">Screenshot</a>
       </td>
     </tr>
   </tbody>
