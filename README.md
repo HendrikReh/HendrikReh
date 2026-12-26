@@ -154,7 +154,7 @@
   <img src="assets/apps-and-creative-code.svg" width="100%" align="top" alt="Apps &amp; creative code">
 </h2>
 
-<p>RAW photo editing, Apple TV, a tower defense game and a 64 KiB demo.</p>
+<p>RAW photo editing, Apple TV, a tower defense game, a Rubik’s Cube and a 64 KiB demo.</p>
 
 <table>
   <tbody>
@@ -189,6 +189,17 @@
       <td>
         A 3D tower defense game for Apple Silicon Macs, written in Rust with Bevy. Giant crystal-backed bugs march on your lighthouse, and you hold them off with seven towers, a strike from orbit and whatever budget was left over. Three maps with 41 waves, then endless ones. Every model comes from a Blender script, and every sound is synthesized.<br>
         <a href="https://hendrikreh.github.io/Skarnfall/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Skarnfall">Source</a> · <a href="https://hendrikreh.github.io/Skarnfall/guide.html">Player’s guide</a> · <a href="https://github.com/HendrikReh/Skarnfall/blob/main/docs/screenshots/undercroft.png">Screenshot</a>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://github.com/HendrikReh/RubicCube"><img src="assets/rubiccube-logo.png" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>RubicCube</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        A 3D Rubik’s Cube for Apple Silicon Macs, written in Rust with Bevy. Mix it at random or start from one of 12 patterns, then race the clock. Or let the computer solve it, in about 19 turns or layer by layer with every step explained. A ten-chapter tutorial teaches you to do it yourself, and a coach notices wrong turns. The models come from a Blender script, and every sound is synthesized.<br>
+        <a href="https://github.com/HendrikReh/RubicCube#run-it">Build it yourself</a> · <a href="https://github.com/HendrikReh/RubicCube">Source</a> · <a href="https://github.com/HendrikReh/RubicCube#what-it-does">What it does</a> · <a href="https://github.com/HendrikReh/RubicCube#controls">Controls</a>
       </td>
     </tr>
     <tr>
