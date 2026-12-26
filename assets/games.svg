@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title">
+  <title id="title">Games</title>
+  <style>
+    @media (max-width: 540px) {
+      text { font-size: 57px; transform: translateY(4px) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1233"/>
+      <stop offset=".5" stop-color="#2c2a63"/>
+      <stop offset="1" stop-color="#8a4a78"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffd98a" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#ffe39a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffe39a" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop offset="0" stop-color="#091725"/>
+      <stop offset=".45" stop-color="#0b1c2b"/>
+      <stop offset=".59" stop-color="#0b1c2b" stop-opacity=".94"/>
+      <stop offset=".8" stop-color="#0b1c2b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1200v132H0z"/>
+  <path fill="#fff3db" d="M700 18h2v2h-2zM742 40h2v2h-2zM872 14h3v3h-3zM905 62h2v2h-2zM1050 16h2v2h-2zM1078 40h2v2h-2zM1150 18h3v3h-3zM1186 58h2v2h-2z"/>
+  <path fill="#1d2150" d="M600 112l80-26 50 14 70-24 80 26 60-14 70 10 60-20 60 18 70-14v50H600z"/>
+  <!-- Lighthouse, Skarnfall -->
+  <path fill="url(#beam)" d="M985 28L640 -14V58L985 36z"/>
+  <ellipse cx="985" cy="32" rx="92" ry="62" fill="url(#glow)"/>
+  <path fill="#071624" d="M600 124l120-8 150 6 60-14 26-10h58l24 12 62 12 100-8v18H600z"/>
+  <path fill="#fff3db" d="M974 42h22l7 58h-36z"/>
+  <path fill="#ff6f5e" d="M972.200 57h25.600l1.700 14h-29zM968.700 86h32.600l1.700 14h-36z"/>
+  <path fill="#071624" d="M968 38h34v5h-34zM974 24l11-11 11 11z"/>
+  <path fill="#ffe39a" stroke="#071624" stroke-width="2" d="M976 24h18v14h-18z"/>
+  <!-- Cube, RubicCube -->
+  <g><path fill="#081521" stroke="#081521" stroke-width="3" stroke-linejoin="round" d="M856.0 28.0L896.3 51.2L896.3 97.8L856.0 121.0L815.7 97.8L815.7 51.2z"/><path fill="#fff3db" d="M856.0 29.4L867.0 35.8L856.0 42.1L845.0 35.8zM869.4 37.1L880.4 43.5L869.4 49.9L858.4 43.5zM842.6 37.1L853.6 43.5L842.6 49.9L831.6 43.5zM869.4 52.6L880.4 59.0L869.4 65.4L858.4 59.0zM842.6 52.6L853.6 59.0L842.6 65.4L831.6 59.0zM856.0 60.4L867.0 66.8L856.0 73.1L845.0 66.8zM830.4 92.1L841.4 98.4L841.4 111.2L830.4 104.8z"/><path fill="#ffcf84" d="M882.8 44.9L893.9 51.2L882.8 57.6L871.8 51.2zM816.9 68.8L827.9 75.2L827.9 87.9L816.9 81.6zM870.6 82.9L881.6 76.6L881.6 89.3L870.6 95.7z"/><path fill="#35d6c0" d="M856.0 44.9L867.0 51.2L856.0 57.6L845.0 51.2zM816.9 53.3L827.9 59.7L827.9 72.4L816.9 66.1zM830.4 61.1L841.4 67.4L841.4 80.2L830.4 73.8zM830.4 76.6L841.4 82.9L841.4 95.7L830.4 89.3zM843.8 84.3L854.8 90.7L854.8 103.4L843.8 97.1zM816.9 84.3L827.9 90.7L827.9 103.4L816.9 97.1zM843.8 99.8L854.8 106.2L854.8 118.9L843.8 112.6zM857.2 106.2L868.2 99.8L868.2 112.6L857.2 118.9z"/><path fill="#ff6f5e" d="M829.2 44.9L840.2 51.2L829.2 57.6L818.1 51.2zM843.8 68.8L854.8 75.2L854.8 87.9L843.8 81.6zM857.2 75.2L868.2 68.8L868.2 81.6L857.2 87.9zM870.6 67.4L881.6 61.1L881.6 73.8L870.6 80.2zM884.1 59.7L895.1 53.3L895.1 66.1L884.1 72.4zM857.2 90.7L868.2 84.3L868.2 97.1L857.2 103.4zM884.1 75.2L895.1 68.8L895.1 81.6L884.1 87.9zM870.6 98.4L881.6 92.1L881.6 104.8L870.6 111.2zM884.1 90.7L895.1 84.3L895.1 97.1L884.1 103.4z"/></g>
+  <!-- Network, HackerZ -->
+  <g fill="none" stroke-width="2.5" stroke-linejoin="round">
+    <path stroke="#52efcf" opacity=".75" d="M1093 84L1110 64M1132 63L1155 78M1100 95L1150 89M1131 51L1200 34"/>
+    <path fill="#0c2937" stroke="#52efcf" d="M1099.0 96.0L1090.5 103.4L1073.5 103.4L1065.0 96.0L1073.5 88.6L1090.5 88.6zM1132.0 56.0L1125.0 62.1L1111.0 62.1L1104.0 56.0L1111.0 49.9L1125.0 49.9zM1185.0 86.0L1176.5 93.4L1159.5 93.4L1151.0 86.0L1159.5 78.6L1176.5 78.6z"/>
+    <path fill="#0c2937" stroke="#b9fff0" d="M1074 94V72h16v22zM1074 79h16M1074 86h16M1160 84V62h16v22zM1160 69h16M1160 76h16"/>
+    <path fill="#3a1026" stroke="#ff5f73" d="M1118 24l11 12-11 16-11-16zM1107 36h22"/>
+  </g>
+  <path fill="url(#ink)" d="M0 0h1200v132H0z"/>
+
+  <!-- Chapter mark and title -->
+  <g transform="translate(34 30)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path stroke="#50e4ca" d="M21 16h30c11 0 16 8 18 19l3 15c1 8-9 12-14 5l-7-10H21l-7 10c-5 7-15 3-14-5l3-15c2-11 7-19 18-19z"/>
+    <path stroke="#ff8062" d="M22 25v12M16 31h12"/>
+    <path stroke="#ff8062" stroke-width="7" d="M45 35h.1M55 27h.1"/>
+  </g>
+  <text x="135" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-.8" fill="#fff3db">Games</text>
+</svg>

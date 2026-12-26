@@ -10,7 +10,8 @@
   <a href="#user-content-backgammon-ai">Backgammon</a> ·
   <a href="#user-content-verifiable-ai">Verifiable AI</a> ·
   <a href="#user-content-security-and-reverse-engineering">Security</a> ·
-  <a href="#user-content-apps-and-creative-code">Apps &amp; creative code</a>
+  <a href="#user-content-apps-and-creative-code">Apps &amp; creative code</a> ·
+  <a href="#user-content-games">Games</a>
 </p>
 
 <!-- Leave room for the sticky profile tabs above each linked heading. -->
@@ -154,7 +155,7 @@
   <img src="assets/apps-and-creative-code.svg" width="100%" align="top" alt="Apps &amp; creative code">
 </h2>
 
-<p>RAW photo editing, Apple TV, a tower defense game, a Rubik’s Cube and a 64 KiB demo.</p>
+<p>RAW photo editing, Apple TV and a 64 KiB demo.</p>
 
 <table>
   <tbody>
@@ -182,15 +183,27 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://hendrikreh.github.io/Skarnfall/"><img src="https://raw.githubusercontent.com/HendrikReh/Skarnfall/main/pages/assets/logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Skarnfall</strong></a>
+        <a href="https://github.com/HendrikReh/neondojo-intro"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonDojo Intro</strong></a>
       </th>
     </tr>
     <tr>
       <td>
-        A 3D tower defense game for Apple Silicon Macs, written in Rust with Bevy. Giant crystal-backed bugs march on your lighthouse, and you hold them off with seven towers, a strike from orbit and whatever budget was left over. Three maps with 41 waves, then endless ones. Every model comes from a Blender script, and every sound is synthesized.<br>
-        <a href="https://hendrikreh.github.io/Skarnfall/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Skarnfall">Source</a> · <a href="https://hendrikreh.github.io/Skarnfall/guide.html">Player’s guide</a> · <a href="https://github.com/HendrikReh/Skarnfall/blob/main/docs/screenshots/undercroft.png">Screenshot</a>
+        A demoscene intro for Apple Silicon Macs with six scenes in 40 seconds and under 64 KiB. A single ARM64 assembly file draws every frame and synthesizes the stereo soundtrack. Playback needs no external images, fonts or audio files.<br>
+        <a href="https://github.com/HendrikReh/neondojo-intro/releases/tag/v1.0.0">Download v1.0.0</a> · <a href="https://github.com/HendrikReh/neondojo-intro/releases/download/v1.0.0/NeonDojo-Retina.mp4">Watch the MP4</a> · <a href="https://github.com/HendrikReh/neondojo-intro">Source</a> · <a href="https://github.com/HendrikReh/neondojo-intro#screenshots">Screenshots</a>
       </td>
     </tr>
+  </tbody>
+</table>
+
+<h2>
+  <a name="games"></a><br><br>
+  <img src="assets/games.svg" width="100%" align="top" alt="Games">
+</h2>
+
+<p>A Rubik’s Cube, a break-in and a lighthouse under siege.</p>
+
+<table>
+  <tbody>
     <tr>
       <th align="left" width="1000">
         <a href="https://hendrikreh.github.io/RubicCube/"><img src="assets/rubiccube-logo.png" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>RubicCube</strong></a>
@@ -204,13 +217,24 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://github.com/HendrikReh/neondojo-intro"><img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>NeonDojo Intro</strong></a>
+        <a href="https://hendrikreh.github.io/HackerZ/"><img src="https://raw.githubusercontent.com/HendrikReh/HackerZ/master/pages/assets/logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>HackerZ</strong></a>
       </th>
     </tr>
     <tr>
       <td>
-        A demoscene intro for Apple Silicon Macs with six scenes in 40 seconds and under 64 KiB. A single ARM64 assembly file draws every frame and synthesizes the stereo soundtrack. Playback needs no external images, fonts or audio files.<br>
-        <a href="https://github.com/HendrikReh/neondojo-intro/releases/tag/v1.0.0">Download v1.0.0</a> · <a href="https://github.com/HendrikReh/neondojo-intro/releases/download/v1.0.0/NeonDojo-Retina.mp4">Watch the MP4</a> · <a href="https://github.com/HendrikReh/neondojo-intro">Source</a> · <a href="https://github.com/HendrikReh/neondojo-intro#screenshots">Screenshots</a>
+        A cyberpunk hacking game for the Mac, written in Swift with RealityKit. Put your own programs together, slip into a clinic’s network and copy one record before the trace reaches 100. The clinic learns your tricks, and it talks to you. Die in there, and the next copy of you wakes up a day later, one memory short. The first prototype has one break-in and a tutorial. The models come from Blender, and every sound effect is synthesized.<br>
+        <a href="https://hendrikreh.github.io/HackerZ/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/HackerZ">Source</a> · <a href="https://hendrikreh.github.io/HackerZ/guide.html">Player’s guide</a> · <a href="https://hendrikreh.github.io/HackerZ/assets/vault-run.webp">Screenshot</a>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://hendrikreh.github.io/Skarnfall/"><img src="https://raw.githubusercontent.com/HendrikReh/Skarnfall/main/pages/assets/logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Skarnfall</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        A 3D tower defense game for Apple Silicon Macs, written in Rust with Bevy. Giant crystal-backed bugs march on your lighthouse, and you hold them off with nine towers, a strike from orbit and whatever budget was left over. Three maps with 41 waves, then endless ones. Every model comes from a Blender script, and every sound is synthesized.<br>
+        <a href="https://hendrikreh.github.io/Skarnfall/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Skarnfall">Source</a> · <a href="https://hendrikreh.github.io/Skarnfall/guide.html">Player’s guide</a> · <a href="https://github.com/HendrikReh/Skarnfall/blob/main/docs/screenshots/undercroft.png">Screenshot</a>
       </td>
     </tr>
   </tbody>
