@@ -228,46 +228,46 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://hendrikreh.github.io/HackerZ/"><img src="assets/hackerz-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>HackerZ</strong></a>
+        <img src="assets/hackerz-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>HackerZ</strong>
       </th>
     </tr>
     <tr>
       <td>
         A cyberpunk hacking game for the Mac, written in Swift with RealityKit. Put your own programs together, slip into a clinic’s network and copy one record before the trace reaches 100. The clinic learns your tricks, and it talks to you. Die in there, and the next copy of you wakes up a day later, one memory short. Three smaller jobs pay for better hardware, and a missing crate leads into a network nobody has a map of. It is still a prototype, with a tutorial and three difficulty levels. The models come from Blender, and every sound effect is synthesized.<br>
-        <a href="https://hendrikreh.github.io/HackerZ/">Project page</a> · <a href="https://hendrikreh.github.io/HackerZ/guide.html">Player’s guide</a> · <a href="https://hendrikreh.github.io/HackerZ/assets/vault-run.webp">Screenshot</a> · Private repository
+        Private repository
       </td>
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://hendrikreh.github.io/Skarnfall/"><img src="assets/skarnfall-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Skarnfall</strong></a>
+        <img src="assets/skarnfall-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Skarnfall</strong>
       </th>
     </tr>
     <tr>
       <td>
         A 3D tower defense game for Apple Silicon Macs, written in Rust with Bevy. Giant crystal-backed bugs march on your lighthouse, and you hold them off with nine towers, a strike from orbit and whatever budget was left over. Three maps with 41 waves, then endless ones. Every model comes from a Blender script, and every sound is synthesized.<br>
-        <a href="https://hendrikreh.github.io/Skarnfall/">Project page</a> · <a href="https://hendrikreh.github.io/Skarnfall/guide.html">Player’s guide</a> · <a href="https://hendrikreh.github.io/Skarnfall/#towers">The nine towers</a> · <a href="https://hendrikreh.github.io/Skarnfall/assets/map-undercroft.webp">Screenshot</a> · Private repository
+        Private repository
       </td>
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://hendrikreh.github.io/Apex/"><img src="assets/apex-logo.png" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Apex</strong></a>
+        <img src="assets/apex-logo.png" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Apex</strong>
       </th>
     </tr>
     <tr>
       <td>
         A space trading and combat game for Apple Silicon Macs, written in Rust with Bevy. Start with a small ship and 600 credits and make a living among 240 star systems. Haul cargo, hunt bounties, guard convoys, or smuggle and hope that no patrol comes aboard. Rob a hauler, and there is a price on your own head. Wrecks drift where nobody keeps order, some with cargo left, and the shape of a crate tells you what is inside. Some of the ships out there answer no hail. Ten flying lessons teach you to steer, shoot and dock. The graphics chip works out nine kinds of planets, their moons and their rings while you fly. Every model comes from a Blender script, and every sound is synthesized.<br>
-        <a href="https://hendrikreh.github.io/Apex/">Project page</a> · <a href="https://hendrikreh.github.io/Apex/help.html">Controls and help</a> · <a href="https://hendrikreh.github.io/Apex/#worlds">Planets and moons</a> · <a href="https://hendrikreh.github.io/Apex/assets/boarding.webp">Screenshot</a> · Private repository
+        Private repository
       </td>
     </tr>
     <tr>
       <th align="left" width="1000">
-        <a href="https://hendrikreh.github.io/Diastole/"><img src="assets/diastole-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Diastole</strong></a>
+        <img src="assets/diastole-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Diastole</strong>
       </th>
     </tr>
     <tr>
       <td>
         A vertical shooter for Apple Silicon Macs, written in Rust with Bevy. You are a winged seed, and something is choking the heart of the world. Six regions lie in between, from the jungle over a desert full of dinosaur bones to a field of lava, with a guardian and a boss in each. Hold your breath, and everything slows down except you. Nectar buys rockets, a laser, drones, bombs and a shield that grows back, and you can see each of them on the ship. The ten best flights go into the high scores. Play it with a keyboard, a mouse or a PS5 controller, as fast as you dare, because speed multiplies your points. A calm voice tells you what is coming. Every model comes from a Blender script, and every sound is synthesized.<br>
-        <a href="https://hendrikreh.github.io/Diastole/">Project page</a> · <a href="https://hendrikreh.github.io/Diastole/help.html">Controls and help</a> · <a href="https://hendrikreh.github.io/Diastole/#regions">The six regions</a> · <a href="https://hendrikreh.github.io/Diastole/#sound">Hear the announcer</a> · <a href="https://hendrikreh.github.io/Diastole/assets/desert.webp">Screenshot</a> · Private repository
+        Private repository
       </td>
     </tr>
   </tbody>
