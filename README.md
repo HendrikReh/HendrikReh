@@ -121,7 +121,7 @@
     </tr>
     <tr>
       <td>
-        Hopper scripts and a native Mac app for answering questions about Apple Silicon binaries. Select a call, branch or memory access in Hopper, then follow the instructions behind each possible result. <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html">Hopper Investigations</a> keeps reports, evidence and notes together, compares arm64 and arm64e code and verifies findings against the original binary.<br>
+        Hopper scripts and a native Mac app for answering questions about Apple Silicon binaries. Select a call, branch or memory access in Hopper to see each possible result with its condition and the instructions behind it. <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html">Hopper Investigations</a> keeps reports, evidence and notes together, compares arm64 and arm64e code and verifies findings against the original binary. The next version adds <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_investigations.html#get-help-while-you-read">help icons, tooltips and a built-in guide</a>.<br>
         <a href="https://github.com/HendrikReh/hopper_reverse_toolkit/releases/tag/v2.4.0">Download v2.4.0</a> · <a href="https://github.com/HendrikReh/hopper_reverse_toolkit">Source</a> · <a href="https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html">Ask About This in Codex or Claude Code</a>
       </td>
     </tr>
