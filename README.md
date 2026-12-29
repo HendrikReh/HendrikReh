@@ -239,13 +239,13 @@
     </tr>
     <tr>
       <th align="left" width="1000">
-        <img src="assets/skarnfall-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Skarnfall</strong>
+        <a href="https://hendrikreh.github.io/Skarnfall/"><img src="assets/skarnfall-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Skarnfall</strong></a>
       </th>
     </tr>
     <tr>
       <td>
         A 3D tower defense game for Apple Silicon Macs, written in Rust with Bevy. Giant crystal-backed bugs march on your lighthouse, and you hold them off with nine towers, a strike from orbit and whatever budget was left over. Three maps with 41 waves, then endless ones. Every model comes from a Blender script, and every sound is synthesized.<br>
-        Private repository
+        <a href="https://hendrikreh.github.io/Skarnfall/#install">Build it yourself</a> · <a href="https://github.com/HendrikReh/Skarnfall">Source</a> · <a href="https://hendrikreh.github.io/Skarnfall/guide.html">Player’s guide</a> · <a href="https://github.com/HendrikReh/Skarnfall/releases">What’s new</a> · <a href="https://github.com/HendrikReh/Skarnfall/blob/main/docs/screenshots/undercroft.png">Screenshot</a>
       </td>
     </tr>
     <tr>
