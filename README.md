@@ -166,8 +166,8 @@
     </tr>
     <tr>
       <td>
-        A native RAW photo manager and editor for Apple Silicon Macs. Find a frame in a large library, develop it in color or black and white, and use masks to adjust just the sky, highlights, midtones or shadows. Send a photo to DxO PureRAW or Affinity, and Folio stacks the result with the original. Your originals stay in their folders, and smart previews let you keep working when a drive is disconnected.<br>
-        <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.12.0">Download Mac app v0.12.0</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">What’s new</a>
+        A native RAW photo manager and editor for Apple Silicon Macs. Choose which photos of a folder to add, or let Folio copy them from a memory card and compare every copy. Find a frame in a large library, develop it in color or black and white, and use masks to adjust just the sky, highlights, midtones or shadows. Send a photo to DxO PureRAW or Affinity, and Folio stacks the result with the original. It never moves or deletes your originals, finds damaged ones, and smart previews let you keep working when a drive is disconnected.<br>
+        <a href="https://github.com/HendrikReh/Folio/releases/tag/v0.13.0">Download Mac app v0.13.0</a> · <a href="https://github.com/HendrikReh/Folio">Source</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#2-first-steps">Import your photos</a> · <a href="https://github.com/HendrikReh/Folio/blob/main/docs/Manual.md#8-developing">Develop a photo</a> · <a href="https://github.com/HendrikReh/Folio#status">What’s new</a>
       </td>
     </tr>
     <tr>
