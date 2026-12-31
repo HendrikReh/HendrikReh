@@ -15,7 +15,7 @@
   <img src="assets/banner-agents.webp" width="100%" align="top" alt="Tools for AI agents">
 </h2>
 
-Local tools to check what an agent installs, reads and answers.
+Local tools to check what an agent installs and reads.
 
 ### <img src="https://raw.githubusercontent.com/HendrikReh/skillscanner/master/branding/skillscanner-app-icon.svg" width="28" height="28" align="absmiddle" alt=""> [Skillscanner](https://hendrikreh.github.io/skillscanner/)
 
@@ -32,17 +32,12 @@ A local wiki for your agents. You review every proposed change and can trace a c
 Scans prompts and chat transcripts for injection attempts and shows the calculation behind each risk score. This is a proof of concept, and a low score does not prove a prompt is safe.<br>
 [Try it in the browser](https://hendrikreh.github.io/llm-guard/#scanner) · [Download](https://github.com/HendrikReh/llm-guard/releases/latest) · [Source](https://github.com/HendrikReh/llm-guard)
 
-### <img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="28" height="28" align="absmiddle" alt=""> [NeonJudge](https://hendrikreh.github.io/NeonJudge/)
-
-Tests which language models explain backgammon best, local or in the cloud. Code checks catch illegal moves, and blinded expert reviews calibrate the model that acts as judge.<br>
-[Source](https://github.com/HendrikReh/NeonJudge) · [Walkthrough](https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/)
-
 <h2>
   <a name="backgammon"></a><br><br>
   <img src="assets/banner-backgammon.webp" width="100%" align="top" alt="Backgammon">
 </h2>
 
-Two neural engines and the app to study with them.
+Two neural engines, the app to study with them and a test bench for language models.
 
 ### <img src="https://raw.githubusercontent.com/HendrikReh/neondojo/main/assets/neondojo-logo.svg" width="28" height="28" align="absmiddle" alt=""> [NeonDojo](https://hendrikreh.github.io/neondojo/)
 
@@ -58,6 +53,11 @@ A neural engine that ranks moves and evaluates doubling decisions. My fork of [O
 
 Learns checker play and doubling by playing against itself, without human game records. My fork of [Alexander Strehl’s PureTD](https://github.com/alexstrehl/puretd) adds a Rust analysis engine, native training tools and a local dashboard.<br>
 [Download](https://github.com/HendrikReh/puretd/releases/latest) · [Source](https://github.com/HendrikReh/puretd) · [Models and results](https://github.com/HendrikReh/puretd#current-models-and-results)
+
+### <img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="28" height="28" align="absmiddle" alt=""> [NeonJudge](https://hendrikreh.github.io/NeonJudge/)
+
+Tests which language models explain backgammon best, local or in the cloud. Code checks catch illegal moves, and blinded expert reviews calibrate the model that acts as judge.<br>
+[Source](https://github.com/HendrikReh/NeonJudge) · [Walkthrough](https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/)
 
 <h2>
   <a name="games"></a><br><br>
