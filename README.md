@@ -64,13 +64,15 @@ Learns checker play and doubling by playing against itself, without human game r
   <img src="assets/banner-games.webp" width="100%" align="top" alt="Games">
 </h2>
 
-Six games for Apple Silicon Macs, five written in Rust and one in Swift.
+Seven games for Apple Silicon Macs, six written in Rust and one in Swift.
 
 <p>
   <a href="https://hendrikreh.github.io/Apex/"><img src="https://raw.githubusercontent.com/HendrikReh/Apex/main/pages/assets/flight.webp" width="49%" alt="Apex: a wheel-shaped space station in front of a blue planet"></a>
   <a href="https://hendrikreh.github.io/Diastole/"><img src="https://raw.githubusercontent.com/HendrikReh/Diastole/main/pages/assets/lava.webp" width="49%" alt="Diastole: the winged seed fires at glowing plants above a field of lava"></a>
   <a href="https://hendrikreh.github.io/HackerZ/"><img src="https://raw.githubusercontent.com/HendrikReh/HackerZ/master/pages/assets/hero.webp" width="49%" alt="HackerZ: the glowing network of a clinic"></a>
   <a href="https://hendrikreh.github.io/Skarnfall/"><img src="https://raw.githubusercontent.com/HendrikReh/Skarnfall/main/pages/assets/hero.webp" width="49%" alt="Skarnfall: a giant bug approaches the lighthouse"></a>
+  <a href="https://hendrikreh.github.io/Leonie/"><img src="https://raw.githubusercontent.com/HendrikReh/Leonie/master/pages/assets/portal.webp" width="49%" alt="Leonie &amp; Ina: a girl in a witch’s hat and her hedgehog toy in front of a glowing portal in an apple tree"></a>
+  <a href="https://hendrikreh.github.io/Leonie/"><img src="https://raw.githubusercontent.com/HendrikReh/Leonie/master/pages/assets/baer.webp" width="49%" alt="Leonie &amp; Ina: a sleeping bear made of moss among giant flowers"></a>
 </p>
 
 ### <img src="assets/apex-logo.png" width="28" height="28" align="absmiddle" alt=""> [Apex](https://hendrikreh.github.io/Apex/)
@@ -87,6 +89,11 @@ A vertical shooter in which you fly a winged seed to the heart of the world. Hol
 
 A cyberpunk hacking game. Put your own programs together, slip into a clinic’s network and get out before it learns your tricks. Still a prototype.<br>
 [Build it yourself](https://github.com/HendrikReh/HackerZ#play) · [Source](https://github.com/HendrikReh/HackerZ)
+
+### <img src="https://raw.githubusercontent.com/HendrikReh/Leonie/master/pages/assets/logo.svg" width="28" height="28" align="absmiddle" alt=""> [Leonie & Ina](https://hendrikreh.github.io/Leonie/)
+
+A 3D discovery game for children, in German. Build with blocks, play hide and seek with Ina the hedgehog and fly through a tunnel of stars to a floating tree. Nobody can lose. The story continues in later versions.<br>
+[Download](https://github.com/HendrikReh/Leonie/releases/latest) · [Source](https://github.com/HendrikReh/Leonie) · [Controls and help (German)](https://hendrikreh.github.io/Leonie/help.html)
 
 ### <img src="assets/skarnfall-logo.svg" width="28" height="28" align="absmiddle" alt=""> [Skarnfall](https://hendrikreh.github.io/Skarnfall/)
 
