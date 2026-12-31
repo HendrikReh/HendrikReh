@@ -107,8 +107,8 @@ Offline football management, in German. Switch from 4-4-2 to 4-3-3 at half-time 
 
 ### <img src="assets/rubiccube-logo.png" width="28" height="28" align="absmiddle" alt=""> [RubicCube](https://hendrikreh.github.io/RubicCube/)
 
-A 3D Rubik’s Cube to race against or learn on. It solves itself in about 19 turns, or layer by layer with every step explained.<br>
-[Build it yourself](https://hendrikreh.github.io/RubicCube/#install) · [Source](https://github.com/HendrikReh/RubicCube)
+A 3D Rubik’s Cube to race against or learn on. It solves itself in about 19 turns, or layer by layer with every step explained. A preview teaches you to solve the real cube in your hands, one turn at a time.<br>
+[Download](https://github.com/HendrikReh/RubicCube/releases/latest) · [Source](https://github.com/HendrikReh/RubicCube) · [Guide](https://hendrikreh.github.io/RubicCube/guide.html)
 
 <h2>
   <a name="security"></a><br><br>
