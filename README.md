@@ -67,13 +67,13 @@ Learns checker play and doubling by playing against itself, without human game r
 Six games for Apple Silicon Macs, five written in Rust and one in Swift.
 
 <p>
-  <a href="https://github.com/HendrikReh/Apex"><img src="https://raw.githubusercontent.com/HendrikReh/Apex/main/pages/assets/flight.webp" width="49%" alt="Apex: a wheel-shaped space station in front of a blue planet"></a>
+  <a href="https://hendrikreh.github.io/Apex/"><img src="https://raw.githubusercontent.com/HendrikReh/Apex/main/pages/assets/flight.webp" width="49%" alt="Apex: a wheel-shaped space station in front of a blue planet"></a>
   <a href="https://hendrikreh.github.io/Diastole/"><img src="https://raw.githubusercontent.com/HendrikReh/Diastole/main/pages/assets/lava.webp" width="49%" alt="Diastole: the winged seed fires at glowing plants above a field of lava"></a>
-  <a href="https://github.com/HendrikReh/HackerZ"><img src="https://raw.githubusercontent.com/HendrikReh/HackerZ/master/pages/assets/hero.webp" width="49%" alt="HackerZ: the glowing network of a clinic"></a>
+  <a href="https://hendrikreh.github.io/HackerZ/"><img src="https://raw.githubusercontent.com/HendrikReh/HackerZ/master/pages/assets/hero.webp" width="49%" alt="HackerZ: the glowing network of a clinic"></a>
   <a href="https://hendrikreh.github.io/Skarnfall/"><img src="https://raw.githubusercontent.com/HendrikReh/Skarnfall/main/pages/assets/hero.webp" width="49%" alt="Skarnfall: a giant bug approaches the lighthouse"></a>
 </p>
 
-### <img src="assets/apex-logo.png" width="28" height="28" align="absmiddle" alt=""> [Apex](https://github.com/HendrikReh/Apex)
+### <img src="assets/apex-logo.png" width="28" height="28" align="absmiddle" alt=""> [Apex](https://hendrikreh.github.io/Apex/)
 
 Start with a small ship and 600 credits and make a living among 240 star systems. Haul cargo, hunt bounties, guard convoys or smuggle. Every model comes from a Blender script, and every sound is synthesized.<br>
 [Build it yourself](https://github.com/HendrikReh/Apex#install) · [Source](https://github.com/HendrikReh/Apex)
@@ -83,7 +83,7 @@ Start with a small ship and 600 credits and make a living among 240 star systems
 A vertical shooter in which you fly a winged seed to the heart of the world. Hold your breath, and everything slows down except you.<br>
 [Download](https://github.com/HendrikReh/Diastole/releases/latest) · [Source](https://github.com/HendrikReh/Diastole) · [Controls and help](https://hendrikreh.github.io/Diastole/help.html)
 
-### <img src="assets/hackerz-logo.svg" width="28" height="28" align="absmiddle" alt=""> [HackerZ](https://github.com/HendrikReh/HackerZ)
+### <img src="assets/hackerz-logo.svg" width="28" height="28" align="absmiddle" alt=""> [HackerZ](https://hendrikreh.github.io/HackerZ/)
 
 A cyberpunk hacking game. Put your own programs together, slip into a clinic’s network and get out before it learns your tricks. Still a prototype.<br>
 [Build it yourself](https://github.com/HendrikReh/HackerZ#play) · [Source](https://github.com/HendrikReh/HackerZ)
