@@ -147,6 +147,17 @@
         <a href="https://github.com/HendrikReh/skillscanner/releases/tag/v0.3.0">Download v0.3.0 (Apple Silicon)</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/v0.3.0/docs/releases.md#download-and-verify">Verify the download</a> · <a href="https://hendrikreh.github.io/skillscanner/#start">Scan your Mac</a> · <a href="https://hendrikreh.github.io/skillscanner/guide.html">User guide</a> · <a href="https://github.com/HendrikReh/skillscanner">Source</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/agent-behaviour.md">What agents run by themselves</a> · <a href="https://github.com/HendrikReh/skillscanner/blob/master/docs/detection.md">What it detects and misses</a>
       </td>
     </tr>
+    <tr>
+      <th align="left" width="1000">
+        <a href="https://hendrikreh.github.io/torwaechter/"><img src="https://raw.githubusercontent.com/HendrikReh/torwaechter/master/branding/torwaechter-logo.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;<strong>Torwächter</strong></a>
+      </th>
+    </tr>
+    <tr>
+      <td>
+        A local, consent-based HTTP and HTTPS privacy inspector for macOS 15+. Bind a loopback proxy for applications you control, encrypt recordings in SQLCipher, run offline fingerprinting rules, compare two sessions and export sanitized reports. Never alters system proxy settings or installs trusted root certificates.<br>
+        <a href="https://hendrikreh.github.io/torwaechter/#start">Build it yourself</a> · <a href="https://hendrikreh.github.io/torwaechter/guide.html">User guide</a> · <a href="https://github.com/HendrikReh/torwaechter">Source</a> · <a href="https://github.com/HendrikReh/torwaechter/blob/master/ARCHITECTURE.md">Architecture</a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
