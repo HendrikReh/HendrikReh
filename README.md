@@ -1,14 +1,14 @@
 <p>
-  <a href="https://blacksmith-consulting.ai"><img src="assets/blacksmith-header.webp" width="100%" alt="Blacksmith for AI: software forged with AI agents. Built in public by Hendrik Reh, AI-augmented builder. An anvil, half glowing metal network, half blue circuit."></a>
+  <a href="https://blacksmithfor.ai"><img src="assets/blacksmith-header.webp" width="100%" alt="Blacksmith for AI: software forged with AI agents. Built in public by Hendrik Reh, AI-augmented builder. An anvil, half glowing metal network, half blue circuit."></a>
 </p>
 
-[Blacksmith for AI](https://blacksmith-consulting.ai) is the workshop of Hendrik Reh, an AI-augmented builder with more than 25 years in enterprise software architecture. The work ranges from tools for AI agents and security software to neural backgammon engines, games and Mac apps, most of them written in Rust and Swift, some in C++ and Python.
+[Blacksmith for AI](https://blacksmithfor.ai) is the workshop of Hendrik Reh, an AI-augmented builder with more than 25 years in enterprise software architecture. The work ranges from tools for AI agents and security software to neural backgammon engines, games and Mac apps, most of them written in Rust and Swift, some in C++ and Python.
 
 **Built in public.** The source code of every project here, its history and the rules for the agents are open to read.
 
 [Tools for AI agents](#user-content-agent-tools) · [Backgammon](#user-content-backgammon) · [Games](#user-content-games) · [Security](#user-content-security) · [Apps and creative code](#user-content-apps) · [Working with AI agents](#user-content-method)
 
-<!-- The website shows the same 18 projects in the same groups and order, with one line each. Change both together. -->
+<!-- The website shows the same projects in the same groups and order, with one line each. Change both together. -->
 <!-- The breaks leave room for the sticky profile tabs above each linked heading. -->
 <h2>
   <a name="agent-tools"></a><br><br>
@@ -68,7 +68,7 @@ Six games for Apple Silicon Macs, five written in Rust and one in Swift.
 
 <p>
   <a href="https://github.com/HendrikReh/Apex"><img src="https://raw.githubusercontent.com/HendrikReh/Apex/main/pages/assets/flight.webp" width="49%" alt="Apex: a wheel-shaped space station in front of a blue planet"></a>
-  <a href="https://github.com/HendrikReh/Diastole"><img src="https://raw.githubusercontent.com/HendrikReh/Diastole/main/pages/assets/lava.webp" width="49%" alt="Diastole: the winged seed fires at glowing plants above a field of lava"></a>
+  <a href="https://hendrikreh.github.io/Diastole/"><img src="https://raw.githubusercontent.com/HendrikReh/Diastole/main/pages/assets/lava.webp" width="49%" alt="Diastole: the winged seed fires at glowing plants above a field of lava"></a>
   <a href="https://github.com/HendrikReh/HackerZ"><img src="https://raw.githubusercontent.com/HendrikReh/HackerZ/master/pages/assets/hero.webp" width="49%" alt="HackerZ: the glowing network of a clinic"></a>
   <a href="https://hendrikreh.github.io/Skarnfall/"><img src="https://raw.githubusercontent.com/HendrikReh/Skarnfall/main/pages/assets/hero.webp" width="49%" alt="Skarnfall: a giant bug approaches the lighthouse"></a>
 </p>
@@ -78,10 +78,10 @@ Six games for Apple Silicon Macs, five written in Rust and one in Swift.
 Start with a small ship and 600 credits and make a living among 240 star systems. Haul cargo, hunt bounties, guard convoys or smuggle. Every model comes from a Blender script, and every sound is synthesized.<br>
 [Build it yourself](https://github.com/HendrikReh/Apex#install) · [Source](https://github.com/HendrikReh/Apex)
 
-### <img src="assets/diastole-logo.svg" width="28" height="28" align="absmiddle" alt=""> [Diastole](https://github.com/HendrikReh/Diastole)
+### <img src="assets/diastole-logo.svg" width="28" height="28" align="absmiddle" alt=""> [Diastole](https://hendrikreh.github.io/Diastole/)
 
 A vertical shooter in which you fly a winged seed to the heart of the world. Hold your breath, and everything slows down except you.<br>
-[Download](https://github.com/HendrikReh/Diastole/releases/latest) · [Source](https://github.com/HendrikReh/Diastole)
+[Download](https://github.com/HendrikReh/Diastole/releases/latest) · [Source](https://github.com/HendrikReh/Diastole) · [Controls and help](https://hendrikreh.github.io/Diastole/help.html)
 
 ### <img src="assets/hackerz-logo.svg" width="28" height="28" align="absmiddle" alt=""> [HackerZ](https://github.com/HendrikReh/HackerZ)
 
@@ -108,7 +108,7 @@ A 3D Rubik’s Cube to race against or learn on. It solves itself in about 19 tu
   <img src="assets/banner-security.webp" width="100%" align="top" alt="Security">
 </h2>
 
-Packet captures and binaries, with evidence that someone else can verify.
+Network traffic and binaries, with evidence that someone else can verify.
 
 ### <img src="https://raw.githubusercontent.com/HendrikReh/fireshark/master/docs/assets/fireshark-logo.svg" width="28" height="28" align="absmiddle" alt=""> [Fireshark](https://hendrikreh.github.io/fireshark/)
 
@@ -119,6 +119,11 @@ A packet analyzer that traces a connection to the process observed behind it. Th
 
 Hopper scripts and a Mac app for questions about Apple Silicon binaries. Select a call or branch to see each possible result with the instructions behind it, or start from a crash report.<br>
 [Download](https://github.com/HendrikReh/hopper_reverse_toolkit/releases/latest) · [Source](https://github.com/HendrikReh/hopper_reverse_toolkit) · [Use it from Codex or Claude Code](https://hendrikreh.github.io/hopper_reverse_toolkit/hopper_mcp.html)
+
+### <img src="https://raw.githubusercontent.com/HendrikReh/torwaechter/master/branding/torwaechter-logo.svg" width="28" height="28" align="absmiddle" alt=""> [Torwächter](https://hendrikreh.github.io/torwaechter/)
+
+A local privacy inspector for the HTTP and HTTPS traffic of apps you control, on macOS 15 or later. It encrypts its recordings, runs fingerprinting rules offline and compares two sessions. It never changes the system proxy or installs a trusted root certificate.<br>
+[Build it yourself](https://hendrikreh.github.io/torwaechter/#start) · [Source](https://github.com/HendrikReh/torwaechter) · [User guide](https://hendrikreh.github.io/torwaechter/guide.html)
 
 <h2>
   <a name="apps"></a><br><br>
@@ -159,4 +164,4 @@ Above the list of settled decisions in [HackerZ](https://github.com/HendrikReh/H
 
 In [Diastole](https://github.com/HendrikReh/Diastole/blob/main/AGENTS.md), where an autopilot plays while the game takes pictures.
 
-What went wrong in Skillscanner, NeonDojo and Diastole is on [blacksmith-consulting.ai](https://blacksmith-consulting.ai/#work), along with more rules and a contact form.
+What went wrong in Skillscanner, NeonDojo and Diastole is on [blacksmithfor.ai](https://blacksmithfor.ai/#work), along with more rules and a contact form.
