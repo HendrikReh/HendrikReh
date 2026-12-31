@@ -44,6 +44,11 @@ Two neural engines, the app to study with them and a test bench for language mod
 Play a match, return to the move you got wrong, compare two alternatives side by side and practice the position as a flashcard. A native Rust app in English and German for Macs with M2 or later.<br>
 [Download](https://github.com/HendrikReh/neondojo/releases/latest) · [Last version for M1](https://github.com/HendrikReh/neondojo/releases/tag/v2.12.0) · [Source](https://github.com/HendrikReh/neondojo)
 
+### <img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="28" height="28" align="absmiddle" alt=""> [NeonJudge](https://hendrikreh.github.io/NeonJudge/)
+
+Tests which language models explain backgammon best, local or in the cloud. Code checks catch illegal moves, and blinded expert reviews calibrate the model that acts as judge.<br>
+[Source](https://github.com/HendrikReh/NeonJudge) · [Walkthrough](https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/)
+
 ### <img src="https://raw.githubusercontent.com/HendrikReh/neongammon/main/docs/assets/neongammon-logo.svg" width="28" height="28" align="absmiddle" alt=""> [NeonGammon](https://hendrikreh.github.io/neongammon/)
 
 A neural engine that ranks moves and evaluates doubling decisions. My fork of [Open Sage](https://github.com/markbgsage/bgsage) pairs its C++17 core with Python bindings for Apple Silicon.<br>
@@ -53,11 +58,6 @@ A neural engine that ranks moves and evaluates doubling decisions. My fork of [O
 
 Learns checker play and doubling by playing against itself, without human game records. My fork of [Alexander Strehl’s PureTD](https://github.com/alexstrehl/puretd) adds a Rust analysis engine, native training tools and a local dashboard.<br>
 [Download](https://github.com/HendrikReh/puretd/releases/latest) · [Source](https://github.com/HendrikReh/puretd) · [Models and results](https://github.com/HendrikReh/puretd#current-models-and-results)
-
-### <img src="https://raw.githubusercontent.com/HendrikReh/NeonJudge/main/assets/neonjudge-logo.svg" width="28" height="28" align="absmiddle" alt=""> [NeonJudge](https://hendrikreh.github.io/NeonJudge/)
-
-Tests which language models explain backgammon best, local or in the cloud. Code checks catch illegal moves, and blinded expert reviews calibrate the model that acts as judge.<br>
-[Source](https://github.com/HendrikReh/NeonJudge) · [Walkthrough](https://hendrikreh.github.io/NeonJudge/e2e-walkthrough/)
 
 <h2>
   <a name="games"></a><br><br>
