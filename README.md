@@ -171,4 +171,4 @@ Above the list of settled decisions in [HackerZ](https://github.com/HendrikReh/H
 
 In [Diastole](https://github.com/HendrikReh/Diastole/blob/main/AGENTS.md), where an autopilot plays while the game takes pictures.
 
-What went wrong in Skillscanner, NeonDojo and Diastole is on [blacksmithfor.ai](https://blacksmithfor.ai/#work), along with more rules and a contact form.
+Selected projects, more rules and a contact form are on [blacksmithfor.ai](https://blacksmithfor.ai/#work).
