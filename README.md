@@ -129,8 +129,8 @@ Hopper scripts and a Mac app for questions about Apple Silicon binaries. Select 
 
 ### <img src="https://raw.githubusercontent.com/HendrikReh/torwaechter/master/branding/torwaechter-logo.svg" width="28" height="28" align="absmiddle" alt=""> [Torwächter](https://hendrikreh.github.io/torwaechter/)
 
-A local privacy inspector for the HTTP and HTTPS traffic of apps you control, on macOS 15 or later. It encrypts its recordings, runs fingerprinting rules offline and compares two sessions. It never changes the system proxy or installs a trusted root certificate.<br>
-[Build it yourself](https://hendrikreh.github.io/torwaechter/#start) · [Source](https://github.com/HendrikReh/torwaechter) · [User guide](https://hendrikreh.github.io/torwaechter/guide.html)
+A local privacy inspector for the HTTP and HTTPS traffic of apps you control, on macOS 15 or later. It visualizes directional traffic and direct-socket bypasses, encrypts recordings with SQLCipher, runs fingerprinting rules offline and compares two sessions. It never changes the system proxy or installs a trusted root certificate.<br>
+[Download](https://github.com/HendrikReh/torwaechter/releases/latest) · [Source](https://github.com/HendrikReh/torwaechter) · [User guide](https://hendrikreh.github.io/torwaechter/guide.html)
 
 <h2>
   <a name="apps"></a><br><br>
